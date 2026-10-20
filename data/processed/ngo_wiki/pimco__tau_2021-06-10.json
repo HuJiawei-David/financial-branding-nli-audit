@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "PIMCO",
+  "capture": "20210526221522",
+  "revision_id": 1024500314,
+  "revision_timestamp": "2021-05-22T14:16:02Z",
+  "n": 21,
+  "chars": 2544,
+  "words": 381
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

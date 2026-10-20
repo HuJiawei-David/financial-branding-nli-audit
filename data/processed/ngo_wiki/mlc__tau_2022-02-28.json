@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "MLC_Limited",
+  "capture": "20220114105525",
+  "revision_id": 1058211202,
+  "revision_timestamp": "2021-12-02T03:36:13Z",
+  "n": 15,
+  "chars": 1735,
+  "words": 274
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

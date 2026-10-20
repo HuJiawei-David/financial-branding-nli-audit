@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Nuveen",
+  "capture": "20210115220801",
+  "revision_id": 993246911,
+  "revision_timestamp": "2020-12-09T16:08:44Z",
+  "n": 26,
+  "chars": 3967,
+  "words": 617
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

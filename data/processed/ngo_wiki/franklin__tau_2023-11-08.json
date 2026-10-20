@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Franklin_Templeton",
+  "capture": "20230522141327",
+  "revision_id": 1150720663,
+  "revision_timestamp": "2023-04-19T19:41:14Z",
+  "n": 55,
+  "chars": 7301,
+  "words": 1140
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

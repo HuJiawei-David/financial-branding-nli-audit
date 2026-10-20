@@ -1,0 +1,91 @@
+{
+  "matched_restricted": {
+    "n": 27,
+    "n_pos": 8,
+    "auroc": 0.3684210526315789,
+    "auroc_ci": [
+      0.1578947368421053,
+      0.5922697368421044
+    ],
+    "perm_p_two_sided": 0.29194161167766447,
+    "positives": [
+      "gsam",
+      "dws",
+      "wisdomtree",
+      "invesco",
+      "hsbc_uk",
+      "mercer_super",
+      "morningstar_au",
+      "hesta"
+    ]
+  },
+  "matched_restricted_v1": {
+    "n": 27,
+    "n_pos": 8,
+    "auroc": 0.6513157894736842,
+    "auroc_ci": [
+      0.39473684210526316,
+      0.8947368421052632
+    ],
+    "perm_p_two_sided": 0.23535292941411717
+  },
+  "window_observed": {
+    "n": 28,
+    "n_pos": 8,
+    "auroc": 0.24999999999999994,
+    "auroc_ci": [
+      0.050000000000000044,
+      0.44375
+    ],
+    "perm_p_two_sided": 0.041591681663667265
+  },
+  "window_observed_v1": {
+    "n": 28,
+    "n_pos": 8,
+    "auroc": 0.6062500000000001,
+    "auroc_ci": [
+      0.33125,
+      0.8624999999999999
+    ],
+    "perm_p_two_sided": 0.40011997600479904
+  },
+  "smd_log_scale": {
+    "vol_evidence_primary": 0.23885236520516415,
+    "vol_wiki_words": 0.209169202228855,
+    "vol_ngo_items": -0.29116339475841585,
+    "vol_owned_sentences": -0.2452397048958136,
+    "share_with_wikipedia": {
+      "positives": 0.7222222222222222,
+      "controls": 0.6909090909090909
+    }
+  },
+  "spearman_dtnew_dtv1": {
+    "rho": 0.2193050193050193,
+    "p": 0.19875619353714677
+  },
+  "leakage_ablation": {
+    "date_filter_only": {
+      "n": 36,
+      "n_pos": 10,
+      "auroc": 0.29999999999999993,
+      "auroc_ci": [
+        0.13461538461538458,
+        0.4846153846153846
+      ],
+      "perm_p_two_sided": 0.0637872425514897
+    },
+    "full_filter": {
+      "n": 36,
+      "n_pos": 10,
+      "auroc": 0.29999999999999993,
+      "auroc_ci": [
+        0.13461538461538458,
+        0.4846153846153846
+      ],
+      "perm_p_two_sided": 0.0637872425514897
+    },
+    "n_items_primary_pool_date_only": 3829,
+    "n_items_primary_pool_full": 3815,
+    "max_abs_score_change": 9.020562075079397e-17
+  }
+}

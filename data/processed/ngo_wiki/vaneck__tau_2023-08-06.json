@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "VanEck",
+  "capture": "20221231173321",
+  "revision_id": 1059702241,
+  "revision_timestamp": "2021-12-11T01:42:49Z",
+  "n": 8,
+  "chars": 658,
+  "words": 111
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

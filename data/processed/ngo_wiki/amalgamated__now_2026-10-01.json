@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Amalgamated_Bank",
+  "capture": "20260727124846",
+  "revision_id": 1364051581,
+  "revision_timestamp": "2026-07-14T05:04:14Z",
+  "n": 66,
+  "chars": 9199,
+  "words": 1380
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "banktrack": {
+    "pages": 0,
+    "items": 0
+   },
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

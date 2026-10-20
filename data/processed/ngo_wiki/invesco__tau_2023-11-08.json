@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Invesco",
+  "capture": "20230917221401",
+  "revision_id": 1162684012,
+  "revision_timestamp": "2023-06-30T15:15:57Z",
+  "n": 23,
+  "chars": 2676,
+  "words": 414
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

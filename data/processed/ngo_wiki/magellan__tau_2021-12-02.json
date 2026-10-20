@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Magellan_Financial_Group",
+  "capture": "20210518075705",
+  "revision_id": 1022954814,
+  "revision_timestamp": "2021-05-13T13:38:40Z",
+  "n": 16,
+  "chars": 2662,
+  "words": 382
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

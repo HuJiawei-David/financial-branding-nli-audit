@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Perpetual_Limited",
+  "capture": "20220616054725",
+  "revision_id": 1091815912,
+  "revision_timestamp": "2022-06-06T15:22:14Z",
+  "n": 20,
+  "chars": 2727,
+  "words": 391
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

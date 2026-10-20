@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "ING_Group",
+  "capture": "20220222121806",
+  "revision_id": 1073359508,
+  "revision_timestamp": "2022-02-22T09:41:53Z",
+  "n": 177,
+  "chars": 23474,
+  "words": 3676
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "banktrack": {
+    "pages": 0,
+    "items": 0
+   },
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

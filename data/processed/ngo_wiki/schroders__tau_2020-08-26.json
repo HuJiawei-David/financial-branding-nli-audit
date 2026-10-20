@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Schroders",
+  "capture": "20200709132402",
+  "revision_id": 951875638,
+  "revision_timestamp": "2020-04-19T10:06:16Z",
+  "n": 28,
+  "chars": 3414,
+  "words": 527
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

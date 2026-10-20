@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "JPMorgan_Chase",
+  "capture": "20260926172804",
+  "revision_id": 1373088644,
+  "revision_timestamp": "2026-09-04T00:29:37Z",
+  "n": 491,
+  "chars": 70554,
+  "words": 11178
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "banktrack": {
+    "pages": 1,
+    "items": 111
+   },
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

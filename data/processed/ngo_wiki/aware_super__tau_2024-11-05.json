@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Aware_Super",
+  "capture": "20241004185719",
+  "revision_id": 1248015678,
+  "revision_timestamp": "2024-09-27T05:28:27Z",
+  "n": 24,
+  "chars": 3002,
+  "words": 477
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

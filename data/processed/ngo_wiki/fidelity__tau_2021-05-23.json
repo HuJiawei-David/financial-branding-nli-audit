@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Fidelity_Investments",
+  "capture": "20210515163442",
+  "revision_id": 1014139860,
+  "revision_timestamp": "2021-03-25T11:53:05Z",
+  "n": 86,
+  "chars": 12655,
+  "words": 1879
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

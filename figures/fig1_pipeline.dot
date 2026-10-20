@@ -1,0 +1,18 @@
+digraph G {
+  rankdir=LR; nodesep=0.25; ranksep=0.35; bgcolor="white";
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=15, color="#52514e", fillcolor="#f3f2ef", penwidth=0.8];
+  edge [color="#52514e", arrowsize=0.6, penwidth=0.8];
+  subgraph cluster_in { label="Inputs dated before cutoff τ"; fontname="Helvetica"; fontsize=15; color="#c9c8c3"; style="rounded";
+    owned [label="Owned web pages\n(Wayback snapshots ≤ τ)"];
+    ev [label="Third-party evidence ≤ τ\nWikipedia revision · NGO profiles"]; }
+  gate [label="Claim gate\n(bge + zero-shot NLI, LR)\nA1"];
+  filt [label="Leakage filter\n(date ≤ τ, regulator/subject terms)"];
+  ret [label="Relevance retrieval\ntop-k evidence per claim\n(bge cosine)"];
+  nli [label="NLI cross-encoder\nP(entail, neutral, contradict)\nA2"];
+  agg [label="Claim divergence\nD(c) = max_j (con − ent)"];
+  ent [label="Entity score\nΔT(i, τ) = mean_c D(c)", fillcolor="#dbe8f8", color="#2a78d6"];
+  cal [label="Calibration\n(probability for review)"];
+  card [label="Evidence cards\n& operating points"];
+  {rank=same; owned; ev;} {rank=same; gate; filt;} {rank=same; ret; nli;} {rank=same; agg; ent;}
+  owned -> gate -> ret; ev -> filt -> ret; ret -> nli; nli -> agg -> ent; ent -> card; agg -> cal -> card;
+}

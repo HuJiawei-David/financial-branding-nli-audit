@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Hostplus",
+  "capture": "20220502010857",
+  "revision_id": 1073112590,
+  "revision_timestamp": "2022-02-21T02:51:11Z",
+  "n": 4,
+  "chars": 628,
+  "words": 99
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

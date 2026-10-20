@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "ABN_AMRO",
+  "capture": "20220216024704",
+  "revision_id": 1071998164,
+  "revision_timestamp": "2022-02-15T12:56:11Z",
+  "n": 117,
+  "chars": 17684,
+  "words": 2922
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "banktrack": {
+    "pages": 2,
+    "items": 84
+   },
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "NatWest_Group",
+  "capture": "20210818010404",
+  "revision_id": 1038381084,
+  "revision_timestamp": "2021-08-12T06:27:36Z",
+  "n": 147,
+  "chars": 22596,
+  "words": 3711
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "banktrack": {
+    "pages": 1,
+    "items": 67
+   },
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

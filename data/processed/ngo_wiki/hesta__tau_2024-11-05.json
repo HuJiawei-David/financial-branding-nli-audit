@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "HESTA",
+  "capture": "20241004170858",
+  "revision_id": 1217215796,
+  "revision_timestamp": "2024-04-04T14:21:29Z",
+  "n": 8,
+  "chars": 875,
+  "words": 134
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

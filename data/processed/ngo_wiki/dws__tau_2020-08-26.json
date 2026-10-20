@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "DWS_Group",
+  "capture": "20200709133614",
+  "revision_id": 966528063,
+  "revision_timestamp": "2020-07-07T16:03:06Z",
+  "n": 280,
+  "chars": 41114,
+  "words": 6472
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

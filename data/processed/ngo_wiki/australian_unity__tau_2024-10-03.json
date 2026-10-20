@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Australian_Unity",
+  "capture": "20240926151333",
+  "revision_id": 1245170966,
+  "revision_timestamp": "2024-09-11T12:46:24Z",
+  "n": 15,
+  "chars": 2098,
+  "words": 306
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

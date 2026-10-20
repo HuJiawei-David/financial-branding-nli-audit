@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Diversa",
+  "capture": "20200523122754",
+  "revision_id": 881567949,
+  "revision_timestamp": "2019-02-03T12:29:48Z",
+  "n": 10,
+  "chars": 1634,
+  "words": 224
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

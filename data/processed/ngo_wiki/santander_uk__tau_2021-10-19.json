@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Santander_UK",
+  "capture": "20210818154950",
+  "revision_id": 1032141077,
+  "revision_timestamp": "2021-07-05T18:36:21Z",
+  "n": 59,
+  "chars": 8184,
+  "words": 1282
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "banktrack": {
+    "pages": 0,
+    "items": 0
+   },
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

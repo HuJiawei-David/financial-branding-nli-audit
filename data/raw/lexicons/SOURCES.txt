@@ -1,0 +1,2 @@
+e2d1328682bab7d2187684fb9f5420bb730401c9eefc00daf835edd203f4859d  Loughran-McDonald_MasterDictionary_1993-2025.csv
+source: https://drive.google.com/file/d/1iq2RUf8qGFEAk1g8wQntP3habOnR3fXF (linked from https://sraf.nd.edu/loughranmcdonald-master-dictionary/), fetched 2026-10-19T00:34:42Z

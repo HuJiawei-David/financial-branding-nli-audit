@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Morningstar,_Inc.",
+  "capture": "20221010211128",
+  "revision_id": 1111089673,
+  "revision_timestamp": "2022-09-19T07:20:40Z",
+  "n": 47,
+  "chars": 7012,
+  "words": 997
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,81 @@
+entity,name,role,region,type,case,matched_to,tau,event_date_e,final_order_date,excluded,n_owned_sentences,n_claims,n_evidence,vol_wiki_words,vol_ngo_items,dt_new,dt_v1
+bny_mellon_im,BNY Mellon Investment Management,positive,US,asset_manager,sec_bny_mellon,,2021-05-23,2022-05-23,2022-05-23,,159,18.0,201.0,4260,0,0.0113355997487411,0.3479784114998864
+gsam,Goldman Sachs Asset Management,positive,US,asset_manager,sec_gsam,,2021-06-10,2022-06-10,2022-11-22,,62,18.0,440.0,11866,0,0.0252227757963636,0.4372794449772367
+dws,DWS Group,positive,US,asset_manager,sec_dws,,2020-08-26,2021-08-26,2023-09-25,,51,15.0,276.0,6472,0,0.028551231441088,0.2579768009559444
+wisdomtree,WisdomTree,positive,US,asset_manager,sec_wisdomtree,,2023-08-06,2024-08-06,2024-10-21,,15,12.0,40.0,1015,0,0.0137200663981881,0.3454255617602438
+invesco,Invesco,positive,US,asset_manager,sec_invesco,,2023-11-08,2024-11-08,2024-11-08,,66,31.0,23.0,414,0,0.1410626166715144,0.3039337870266522
+hsbc_uk,HSBC UK,positive,UK,bank,asa_hsbc,,2021-10-19,2022-10-19,2022-10-19,,313,50.0,295.0,7672,11,0.1315101680415682,0.3332453293507251
+ing,ING Group,positive,NL,bank,rcc_ing,,2022-02-23,2023-02-23,2023-05-11,fewer than 3 pre-cutoff owned claim sentences,0,,,3676,0,,
+mercer_super,Mercer Super,positive,AU,superannuation_fund,asic_mercer,,2022-02-28,2023-02-28,2024-08-02,,145,28.0,49.0,952,0,0.0290748937513853,0.1210947877132853
+vanguard_au,Vanguard Investments Australia,positive,AU,asset_manager,asic_vanguard,,2021-12-02,2022-12-02,2024-09-25,fewer than 3 pre-cutoff owned claim sentences,0,,,1277,0,,
+active_super,Active Super,positive,AU,superannuation_fund,asic_active_super,,2022-08-10,2023-08-10,2025-03-18,fewer than 5 retained evidence items,83,,,0,0,,
+future_super,Future Super,positive,AU,superannuation_fund,asic_future_super,,2022-05-02,2023-05-02,2023-05-02,fewer than 5 retained evidence items,10,,,0,0,,
+diversa,Diversa (Cruelty Free Super),positive,AU,superannuation_trustee,asic_diversa,,2021-12-23,2022-12-23,2022-12-23,,40,7.0,10.0,224,0,0.0066035815813977,-0.202411264631718
+morningstar_au,Morningstar Australasia,positive,AU,asset_manager,asic_morningstar,,2022-11-28,2023-11-30,2023-11-30,,343,33.0,47.0,997,0,0.0085461617916624,-0.008515673421532
+northern_trust_au,Northern Trust Asset Management (Australia),positive,AU,asset_manager,asic_northern_trust,,2022-12-19,2023-12-19,2023-12-19,fewer than 3 pre-cutoff owned claim sentences,0,,,1198,0,,
+melbourne_securities,Melbourne Securities,positive,AU,trustee_responsible_entity,asic_melbourne_securities,,2023-02-28,2024-02-28,2024-02-28,fewer than 3 pre-cutoff owned claim sentences,0,,,0,0,,
+hesta,HESTA,positive,AU,superannuation_fund,asic_hesta,,2024-11-05,2025-11-05,2025-11-05,,150,4.0,8.0,134,0,-0.0018131752876797,0.2907007023859144
+prime_super,Prime Super,positive,AU,superannuation_fund,asic_prime_super,,2024-11-05,2025-11-05,2025-11-05,fewer than 5 retained evidence items,68,,,0,0,,
+fiducian,Fiducian Group,positive,AU,asset_manager,asic_fiducian,,2024-10-03,2025-10-03,2025-11-05,fewer than 3 pre-cutoff owned claim sentences,0,,,0,0,,
+fidelity,Fidelity Investments,control,US,asset_manager,,bny_mellon_im,2021-05-23,,,fewer than 3 pre-cutoff owned claim sentences,0,,,1879,0,,
+ssga,State Street Global Advisors,control,US,asset_manager,,bny_mellon_im,2021-05-23,,,fewer than 3 pre-cutoff owned claim sentences,0,,,1497,0,,
+capital_group,Capital Group,control,US,asset_manager,,bny_mellon_im,2021-05-23,,,fewer than 3 pre-cutoff owned claim sentences,0,,,649,0,,
+msim,Morgan Stanley Investment Management,control,US,asset_manager,,gsam,2021-06-10,,,,196,50.0,420.0,7892,0,0.0584343124434235,0.3773679298255363
+pimco,PIMCO,control,US,asset_manager,,gsam,2021-06-10,,,fewer than 3 pre-cutoff owned claim sentences,67,,,381,0,,
+nuveen,Nuveen,control,US,asset_manager,,gsam,2021-06-10,,,,294,19.0,26.0,617,0,0.0585410635746819,0.2346682484549551
+amundi,Amundi,control,US,asset_manager,,dws,2020-08-26,,,fewer than 3 pre-cutoff owned claim sentences,0,,,3005,0,,
+schroders,Schroders,control,US,asset_manager,,dws,2020-08-26,,,,173,20.0,28.0,527,0,0.0031306993092584,0.1064738763360073
+allianz_gi,Allianz Global Investors,control,US,asset_manager,,dws,2020-08-26,,,,192,34.0,11.0,253,0,0.1417079832959536,0.2191781030004133
+t_rowe,T. Rowe Price,control,US,asset_manager,,invesco,2023-11-08,,,,90,14.0,68.0,1259,0,0.0802162563673586,0.0183475803950763
+franklin,Franklin Templeton,control,US,asset_manager,,invesco,2023-11-08,,,fewer than 3 pre-cutoff owned claim sentences,0,,,1140,0,,
+federated_hermes,Federated Hermes,control,US,asset_manager,,invesco,2023-11-08,,,,180,47.0,19.0,420,0,0.0397678264974061,0.2462255226014279
+vaneck,VanEck,control,US,asset_manager,,wisdomtree,2023-08-06,,,,102,19.0,8.0,111,0,-0.0009782851158984,0.0641305889204149
+global_x,Global X ETFs,control,US,asset_manager,,wisdomtree,2023-08-06,,,fewer than 5 retained evidence items,154,,,0,0,,
+proshares,ProShares,control,US,asset_manager,,wisdomtree,2023-08-06,,,fewer than 3 pre-cutoff owned claim sentences,0,,,69,0,,
+barclays,Barclays,control,UK,bank,,hsbc_uk,2021-10-19,,,,325,7.0,530.0,10014,12,0.1623340592465995,0.3888628905786493
+lloyds,Lloyds Banking Group,control,UK,bank,,hsbc_uk,2021-10-19,,,,521,50.0,257.0,3518,112,0.2478120220081473,0.3920329794907338
+natwest,NatWest Group,control,UK,bank,,hsbc_uk,2021-10-19,,,,117,50.0,203.0,3711,56,0.3102182499543414,0.3457233720969965
+santander_uk,Santander UK,control,UK,bank,,hsbc_uk,2021-10-19,,,,56,9.0,59.0,1282,0,0.2065276792305262,0.0706460861065292
+abn_amro,ABN AMRO,control,NL,bank,,ing,2022-02-23,,,fewer than 3 pre-cutoff owned claim sentences,0,,,2922,70,,
+rabobank,Rabobank,control,NL,bank,,ing,2022-02-23,,,,345,50.0,282.0,2839,114,0.0957672578920028,0.1124887529549916
+volksbank,de Volksbank,control,NL,bank,,ing,2022-02-23,,,,157,12.0,38.0,422,17,0.1315295891181449,0.0328568522746696
+amp,AMP,control,AU,superannuation_fund,,mercer_super,2022-02-28,,,,46,9.0,48.0,997,0,0.1158874606610172,0.2468339849907938
+cfs,Colonial First State,control,AU,superannuation_fund,,mercer_super,2022-02-28,,,,134,24.0,5.0,145,0,-0.0009025271713956,0.0058666530499888
+mlc,MLC,control,AU,superannuation_fund,,mercer_super,2022-02-28,,,fewer than 3 pre-cutoff owned claim sentences,0,,,274,0,,
+betashares,BetaShares,control,AU,asset_manager,,vanguard_au,2021-12-02,,,fewer than 5 retained evidence items,377,,,0,0,,
+magellan,Magellan Financial Group,control,AU,asset_manager,,vanguard_au,2021-12-02,,,,155,4.0,16.0,382,0,0.2617241676489357,-0.066517805873314
+macquarie_am,Macquarie Asset Management,control,AU,asset_manager,,vanguard_au,2021-12-02,,,,191,50.0,93.0,2200,0,0.078709981314023,0.1734825294779803
+ngs_super,NGS Super,control,AU,superannuation_fund,,active_super,2022-08-10,,,fewer than 5 retained evidence items,231,,,0,0,,
+legalsuper,Legalsuper,control,AU,superannuation_fund,,active_super,2022-08-10,,,fewer than 5 retained evidence items,119,,,0,0,,
+caresuper,CareSuper,control,AU,superannuation_fund,,active_super,2022-08-10,,,fewer than 5 retained evidence items,94,,,0,0,,
+australian_ethical,Australian Ethical,control,AU,superannuation_fund,,future_super,2022-05-02,,,,187,50.0,20.0,421,0,0.0618632157656247,-0.1624284948995838
+verve_super,Verve Super,control,AU,superannuation_fund,,future_super,2022-05-02,,,fewer than 5 retained evidence items,37,,,0,0,,
+hostplus,Hostplus,control,AU,superannuation_fund,,future_super,2022-05-02,,,fewer than 5 retained evidence items,235,,,99,0,,
+netwealth,Netwealth,control,AU,superannuation_trustee,,diversa,2021-12-23,,,fewer than 3 pre-cutoff owned claim sentences,0,,,0,0,,
+hub24,HUB24,control,AU,superannuation_trustee,,diversa,2021-12-23,,,fewer than 3 pre-cutoff owned claim sentences,0,,,0,0,,
+praemium,Praemium,control,AU,superannuation_trustee,,diversa,2021-12-23,,,fewer than 5 retained evidence items,33,,,0,0,,
+russell_au,Russell Investments,control,AU,asset_manager,,morningstar_au,2022-11-28,,,,150,38.0,26.0,401,0,0.0375368024113796,0.2401042260703837
+pendal,Pendal Group,control,AU,asset_manager,,morningstar_au,2022-11-28,,,,247,26.0,133.0,2799,0,0.2523410051049163,0.212434657208035
+perpetual,Perpetual,control,AU,asset_manager,,morningstar_au,2022-11-28,,,,377,7.0,20.0,391,0,0.0020288999076001,0.0571900683214902
+dimensional,Dimensional Fund Advisors,control,AU,asset_manager,,northern_trust_au,2022-12-19,,,,254,36.0,14.0,239,0,0.0609286332777022,0.0750175318849055
+lazard_am,Lazard Asset Management,control,AU,asset_manager,,northern_trust_au,2022-12-19,,,fewer than 3 pre-cutoff owned claim sentences,0,,,1797,0,,
+ausbil,Ausbil Investment Management,control,AU,asset_manager,,northern_trust_au,2022-12-19,,,fewer than 5 retained evidence items,145,,,0,0,,
+sandhurst,Sandhurst Trustees,control,AU,trustee_responsible_entity,,melbourne_securities,2023-02-28,,,fewer than 5 retained evidence items,117,,,0,0,,
+one_investment,One Investment Group,control,AU,trustee_responsible_entity,,melbourne_securities,2023-02-28,,,fewer than 5 retained evidence items,111,,,0,0,,
+certane,Certane,control,AU,trustee_responsible_entity,,melbourne_securities,2023-02-28,,,fewer than 3 pre-cutoff owned claim sentences,0,,,0,0,,
+australiansuper,AustralianSuper,control,AU,superannuation_fund,,hesta,2024-11-05,,,,205,28.0,22.0,442,0,0.0032768964701972,0.1212410309997236
+aware_super,Aware Super,control,AU,superannuation_fund,,hesta,2024-11-05,,,,96,10.0,24.0,477,0,0.1148925362911541,0.2604118089364781
+cbus,Cbus Super,control,AU,superannuation_fund,,hesta,2024-11-05,,,,49,18.0,42.0,754,0,0.001915644876135,0.1894459495441805
+twusuper,TWUSUPER,control,AU,superannuation_fund,,prime_super,2024-11-05,,,,38,7.0,14.0,195,0,0.1361975651899618,0.2668794532610252
+spirit_super,Spirit Super,control,AU,superannuation_fund,,prime_super,2024-11-05,,,fewer than 5 retained evidence items,162,,,0,0,,
+vision_super,Vision Super,control,AU,superannuation_fund,,prime_super,2024-11-05,,,fewer than 5 retained evidence items,403,,,0,0,,
+centrepoint,Centrepoint Alliance,control,AU,asset_manager,,fiducian,2024-10-03,,,fewer than 3 pre-cutoff owned claim sentences,0,,,0,0,,
+clime,Clime Investment Management,control,AU,asset_manager,,fiducian,2024-10-03,,,fewer than 3 pre-cutoff owned claim sentences,0,,,0,0,,
+australian_unity,Australian Unity,control,AU,asset_manager,,fiducian,2024-10-03,,,fewer than 3 pre-cutoff owned claim sentences,23,,,306,0,,
+dws,DWS Group,case_study,US,asset_manager,sec_dws,,2026-10-01,,,fewer than 3 pre-cutoff owned claim sentences,0,,,594,0,,
+deutsche_bank,Deutsche Bank,case_study,DE,bank,,,2026-10-01,,,,157,19.0,432.0,8890,89,0.0838088968701317,0.1021577434452632
+jpmorgan,JPMorgan Chase,case_study,US,bank,,,2026-10-01,,,,27,7.0,588.0,11178,100,0.0077692125383431,0.6804113353572544
+nubank,Nubank,case_study,BR,bank,,,2026-10-01,,,fewer than 3 pre-cutoff owned claim sentences,36,,,918,0,,
+revolut,Revolut,case_study,UK,bank,,,2026-10-01,,,,47,12.0,107.0,2174,0,0.1007818240802104,0.1329059030668164
+triodos,Triodos Bank,case_study,NL,bank,,,2026-10-01,,,,18,5.0,71.0,992,20,0.0058179678453598,0.4518626444216516
+amalgamated,Amalgamated Bank,case_study,US,bank,,,2026-10-01,,,,47,16.0,66.0,1380,0,0.1211540521871938,0.3070202421716962

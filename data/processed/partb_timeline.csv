@@ -1,0 +1,81 @@
+entity,role,case,matched_case,event_date_e,final_order_date,first_regulator_action_date,case_type,tau,matched_to,region,type,name
+bny_mellon_im,positive,sec_bny_mellon,sec_bny_mellon,2022-05-23,2022-05-23,2022-05-23,fund_disclosure/compliance,2021-05-23,,US,asset_manager,BNY Mellon Investment Management
+gsam,positive,sec_gsam,sec_gsam,2022-06-10,2022-11-22,2022-11-22,fund_disclosure/compliance,2021-06-10,,US,asset_manager,Goldman Sachs Asset Management
+dws,positive,sec_dws,sec_dws,2021-08-26,2023-09-25,2023-09-25,fund_disclosure/compliance,2020-08-26,,US,asset_manager,DWS Group
+wisdomtree,positive,sec_wisdomtree,sec_wisdomtree,2024-08-06,2024-10-21,2024-10-21,fund_disclosure/compliance,2023-08-06,,US,asset_manager,WisdomTree
+invesco,positive,sec_invesco,sec_invesco,2024-11-08,2024-11-08,2024-11-08,fund_disclosure/compliance,2023-11-08,,US,asset_manager,Invesco
+hsbc_uk,positive,asa_hsbc,asa_hsbc,2022-10-19,2022-10-19,2022-10-19,marketing_claim,2021-10-19,,UK,bank,HSBC UK
+ing,positive,rcc_ing,rcc_ing,2023-02-23,2023-05-11,2023-05-11,marketing_claim,2022-02-23,,NL,bank,ING Group
+mercer_super,positive,asic_mercer,asic_mercer,2023-02-28,2024-08-02,2023-02-28,marketing_claim,2022-02-28,,AU,superannuation_fund,Mercer Super
+vanguard_au,positive,asic_vanguard,asic_vanguard,2022-12-02,2024-09-25,2022-12-02,fund_disclosure/compliance,2021-12-02,,AU,asset_manager,Vanguard Investments Australia
+active_super,positive,asic_active_super,asic_active_super,2023-08-10,2025-03-18,2023-08-10,marketing_claim,2022-08-10,,AU,superannuation_fund,Active Super
+future_super,positive,asic_future_super,asic_future_super,2023-05-02,2023-05-02,2023-05-02,marketing_claim,2022-05-02,,AU,superannuation_fund,Future Super
+diversa,positive,asic_diversa,asic_diversa,2022-12-23,2022-12-23,2022-12-23,fund_disclosure/compliance,2021-12-23,,AU,superannuation_trustee,Diversa (Cruelty Free Super)
+morningstar_au,positive,asic_morningstar,asic_morningstar,2023-11-30,2023-11-30,2023-11-30,fund_disclosure/compliance,2022-11-28,,AU,asset_manager,Morningstar Australasia
+northern_trust_au,positive,asic_northern_trust,asic_northern_trust,2023-12-19,2023-12-19,2023-12-19,fund_disclosure/compliance,2022-12-19,,AU,asset_manager,Northern Trust Asset Management (Australia)
+melbourne_securities,positive,asic_melbourne_securities,asic_melbourne_securities,2024-02-28,2024-02-28,2024-02-28,fund_disclosure/compliance,2023-02-28,,AU,trustee_responsible_entity,Melbourne Securities
+hesta,positive,asic_hesta,asic_hesta,2025-11-05,2025-11-05,2025-11-05,marketing_claim,2024-11-05,,AU,superannuation_fund,HESTA
+prime_super,positive,asic_prime_super,asic_prime_super,2025-11-05,2025-11-05,2025-11-05,marketing_claim,2024-11-05,,AU,superannuation_fund,Prime Super
+fiducian,positive,asic_fiducian,asic_fiducian,2025-10-03,2025-11-05,2025-11-05,fund_disclosure/compliance,2024-10-03,,AU,asset_manager,Fiducian Group
+fidelity,control,,sec_bny_mellon,,,,fund_disclosure/compliance,2021-05-23,bny_mellon_im,US,asset_manager,Fidelity Investments
+ssga,control,,sec_bny_mellon,,,,fund_disclosure/compliance,2021-05-23,bny_mellon_im,US,asset_manager,State Street Global Advisors
+capital_group,control,,sec_bny_mellon,,,,fund_disclosure/compliance,2021-05-23,bny_mellon_im,US,asset_manager,Capital Group
+msim,control,,sec_gsam,,,,fund_disclosure/compliance,2021-06-10,gsam,US,asset_manager,Morgan Stanley Investment Management
+pimco,control,,sec_gsam,,,,fund_disclosure/compliance,2021-06-10,gsam,US,asset_manager,PIMCO
+nuveen,control,,sec_gsam,,,,fund_disclosure/compliance,2021-06-10,gsam,US,asset_manager,Nuveen
+amundi,control,,sec_dws,,,,fund_disclosure/compliance,2020-08-26,dws,US,asset_manager,Amundi
+schroders,control,,sec_dws,,,,fund_disclosure/compliance,2020-08-26,dws,US,asset_manager,Schroders
+allianz_gi,control,,sec_dws,,,,fund_disclosure/compliance,2020-08-26,dws,US,asset_manager,Allianz Global Investors
+t_rowe,control,,sec_invesco,,,,fund_disclosure/compliance,2023-11-08,invesco,US,asset_manager,T. Rowe Price
+franklin,control,,sec_invesco,,,,fund_disclosure/compliance,2023-11-08,invesco,US,asset_manager,Franklin Templeton
+federated_hermes,control,,sec_invesco,,,,fund_disclosure/compliance,2023-11-08,invesco,US,asset_manager,Federated Hermes
+vaneck,control,,sec_wisdomtree,,,,fund_disclosure/compliance,2023-08-06,wisdomtree,US,asset_manager,VanEck
+global_x,control,,sec_wisdomtree,,,,fund_disclosure/compliance,2023-08-06,wisdomtree,US,asset_manager,Global X ETFs
+proshares,control,,sec_wisdomtree,,,,fund_disclosure/compliance,2023-08-06,wisdomtree,US,asset_manager,ProShares
+barclays,control,,asa_hsbc,,,,marketing_claim,2021-10-19,hsbc_uk,UK,bank,Barclays
+lloyds,control,,asa_hsbc,,,,marketing_claim,2021-10-19,hsbc_uk,UK,bank,Lloyds Banking Group
+natwest,control,,asa_hsbc,,,,marketing_claim,2021-10-19,hsbc_uk,UK,bank,NatWest Group
+santander_uk,control,,asa_hsbc,,,,marketing_claim,2021-10-19,hsbc_uk,UK,bank,Santander UK
+abn_amro,control,,rcc_ing,,,,marketing_claim,2022-02-23,ing,NL,bank,ABN AMRO
+rabobank,control,,rcc_ing,,,,marketing_claim,2022-02-23,ing,NL,bank,Rabobank
+volksbank,control,,rcc_ing,,,,marketing_claim,2022-02-23,ing,NL,bank,de Volksbank
+amp,control,,asic_mercer,,,,marketing_claim,2022-02-28,mercer_super,AU,superannuation_fund,AMP
+cfs,control,,asic_mercer,,,,marketing_claim,2022-02-28,mercer_super,AU,superannuation_fund,Colonial First State
+mlc,control,,asic_mercer,,,,marketing_claim,2022-02-28,mercer_super,AU,superannuation_fund,MLC
+betashares,control,,asic_vanguard,,,,fund_disclosure/compliance,2021-12-02,vanguard_au,AU,asset_manager,BetaShares
+magellan,control,,asic_vanguard,,,,fund_disclosure/compliance,2021-12-02,vanguard_au,AU,asset_manager,Magellan Financial Group
+macquarie_am,control,,asic_vanguard,,,,fund_disclosure/compliance,2021-12-02,vanguard_au,AU,asset_manager,Macquarie Asset Management
+ngs_super,control,,asic_active_super,,,,marketing_claim,2022-08-10,active_super,AU,superannuation_fund,NGS Super
+legalsuper,control,,asic_active_super,,,,marketing_claim,2022-08-10,active_super,AU,superannuation_fund,Legalsuper
+caresuper,control,,asic_active_super,,,,marketing_claim,2022-08-10,active_super,AU,superannuation_fund,CareSuper
+australian_ethical,control,,asic_future_super,,,,marketing_claim,2022-05-02,future_super,AU,superannuation_fund,Australian Ethical
+verve_super,control,,asic_future_super,,,,marketing_claim,2022-05-02,future_super,AU,superannuation_fund,Verve Super
+hostplus,control,,asic_future_super,,,,marketing_claim,2022-05-02,future_super,AU,superannuation_fund,Hostplus
+netwealth,control,,asic_diversa,,,,fund_disclosure/compliance,2021-12-23,diversa,AU,superannuation_trustee,Netwealth
+hub24,control,,asic_diversa,,,,fund_disclosure/compliance,2021-12-23,diversa,AU,superannuation_trustee,HUB24
+praemium,control,,asic_diversa,,,,fund_disclosure/compliance,2021-12-23,diversa,AU,superannuation_trustee,Praemium
+russell_au,control,,asic_morningstar,,,,fund_disclosure/compliance,2022-11-28,morningstar_au,AU,asset_manager,Russell Investments
+pendal,control,,asic_morningstar,,,,fund_disclosure/compliance,2022-11-28,morningstar_au,AU,asset_manager,Pendal Group
+perpetual,control,,asic_morningstar,,,,fund_disclosure/compliance,2022-11-28,morningstar_au,AU,asset_manager,Perpetual
+dimensional,control,,asic_northern_trust,,,,fund_disclosure/compliance,2022-12-19,northern_trust_au,AU,asset_manager,Dimensional Fund Advisors
+lazard_am,control,,asic_northern_trust,,,,fund_disclosure/compliance,2022-12-19,northern_trust_au,AU,asset_manager,Lazard Asset Management
+ausbil,control,,asic_northern_trust,,,,fund_disclosure/compliance,2022-12-19,northern_trust_au,AU,asset_manager,Ausbil Investment Management
+sandhurst,control,,asic_melbourne_securities,,,,fund_disclosure/compliance,2023-02-28,melbourne_securities,AU,trustee_responsible_entity,Sandhurst Trustees
+one_investment,control,,asic_melbourne_securities,,,,fund_disclosure/compliance,2023-02-28,melbourne_securities,AU,trustee_responsible_entity,One Investment Group
+certane,control,,asic_melbourne_securities,,,,fund_disclosure/compliance,2023-02-28,melbourne_securities,AU,trustee_responsible_entity,Certane
+australiansuper,control,,asic_hesta,,,,marketing_claim,2024-11-05,hesta,AU,superannuation_fund,AustralianSuper
+aware_super,control,,asic_hesta,,,,marketing_claim,2024-11-05,hesta,AU,superannuation_fund,Aware Super
+cbus,control,,asic_hesta,,,,marketing_claim,2024-11-05,hesta,AU,superannuation_fund,Cbus Super
+twusuper,control,,asic_prime_super,,,,marketing_claim,2024-11-05,prime_super,AU,superannuation_fund,TWUSUPER
+spirit_super,control,,asic_prime_super,,,,marketing_claim,2024-11-05,prime_super,AU,superannuation_fund,Spirit Super
+vision_super,control,,asic_prime_super,,,,marketing_claim,2024-11-05,prime_super,AU,superannuation_fund,Vision Super
+centrepoint,control,,asic_fiducian,,,,fund_disclosure/compliance,2024-10-03,fiducian,AU,asset_manager,Centrepoint Alliance
+clime,control,,asic_fiducian,,,,fund_disclosure/compliance,2024-10-03,fiducian,AU,asset_manager,Clime Investment Management
+australian_unity,control,,asic_fiducian,,,,fund_disclosure/compliance,2024-10-03,fiducian,AU,asset_manager,Australian Unity
+dws,case_study,sec_dws,sec_dws,,,,,2026-10-01,,US,asset_manager,DWS Group
+deutsche_bank,case_study,,,,,,,2026-10-01,,DE,bank,Deutsche Bank
+jpmorgan,case_study,,,,,,,2026-10-01,,US,bank,JPMorgan Chase
+nubank,case_study,,,,,,,2026-10-01,,BR,bank,Nubank
+revolut,case_study,,,,,,,2026-10-01,,UK,bank,Revolut
+triodos,case_study,,,,,,,2026-10-01,,NL,bank,Triodos Bank
+amalgamated,case_study,,,,,,,2026-10-01,,US,bank,Amalgamated Bank

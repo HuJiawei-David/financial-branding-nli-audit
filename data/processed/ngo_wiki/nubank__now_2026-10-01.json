@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Nubank",
+  "capture": "20260919202042",
+  "revision_id": 1375017837,
+  "revision_timestamp": "2026-09-15T11:55:32Z",
+  "n": 46,
+  "chars": 5743,
+  "words": 918
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "banktrack": {
+    "pages": 0,
+    "items": 0
+   },
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "AMP_Limited",
+  "capture": "20220127044417",
+  "revision_id": 1060159695,
+  "revision_timestamp": "2021-12-13T20:23:09Z",
+  "n": 51,
+  "chars": 6430,
+  "words": 997
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

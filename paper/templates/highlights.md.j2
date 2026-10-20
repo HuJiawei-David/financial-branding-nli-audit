@@ -1,0 +1,7 @@
+{% set a2 = R.a2 %}# Highlights
+
+- Leakage-safe NLI framework audits sustainability claims of financial institutions
+- NLI scoring beats the prior sentiment-gap delta (AUROC {{ a2.methods['ΔT-new (proposed)'].test.auroc|f(2) }} vs {{ a2.methods['ΔT-v1 (FinBERT-tone sentiment gap)'].test.auroc|f(2) }})
+{% set F = R.a2_more_baselines.finetune if R.a2_more_baselines.finetune is defined else {} %}{% if F.comparison_vs_proposed == 'better' %}- The scorer ties zero-shot NLI; fine-tuning on in-domain claim pairs does better{% else %}- The scorer ties zero-shot NLI; calibration and evidence gating add modest value{% endif %}
+- The earlier trust delta mainly reflected the vocabulary of retrieved text
+- Pre-cutoff contradiction scores did not anticipate ESG enforcement in a pilot test

@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Goldman_Sachs",
+  "capture": "20210608021833",
+  "revision_id": 1024503978,
+  "revision_timestamp": "2021-05-22T14:43:04Z",
+  "n": 445,
+  "chars": 75454,
+  "words": 11866
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

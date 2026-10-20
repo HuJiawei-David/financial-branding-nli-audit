@@ -1,0 +1,1090 @@
+{
+  "counts": {
+    "timeline": {
+      "case_study": 7,
+      "control": 55,
+      "positive": 18
+    },
+    "excluded": [
+      [
+        "case_study",
+        "fewer than 3 pre-cutoff owned claim sentences",
+        2
+      ],
+      [
+        "control",
+        "fewer than 3 pre-cutoff owned claim sentences",
+        21
+      ],
+      [
+        "control",
+        "fewer than 5 retained evidence items",
+        11
+      ],
+      [
+        "positive",
+        "fewer than 3 pre-cutoff owned claim sentences",
+        6
+      ],
+      [
+        "positive",
+        "fewer than 5 retained evidence items",
+        3
+      ]
+    ],
+    "analysed": {
+      "positives": 9,
+      "controls": 23
+    },
+    "claims_per_entity": {
+      "count": 32.0,
+      "mean": 24.34,
+      "std": 16.27,
+      "min": 4.0,
+      "25%": 9.75,
+      "50%": 19.0,
+      "75%": 35.0,
+      "max": 50.0
+    },
+    "evidence_per_entity": {
+      "count": 32.0,
+      "mean": 103.66,
+      "std": 142.77,
+      "min": 8.0,
+      "25%": 20.0,
+      "50%": 39.0,
+      "75%": 103.0,
+      "max": 530.0
+    }
+  },
+  "addition_volume": {
+    "coverage_by_role": {
+      "vol_evidence_primary": {
+        "positives_median": 43.5,
+        "positives_mean": 93.61111111111111,
+        "controls_median": 19.0,
+        "controls_mean": 57.6,
+        "mannwhitney_p": 0.3083273487633459,
+        "n_pos": 18,
+        "n_ctrl": 55
+      },
+      "vol_wiki_words": {
+        "positives_median": 974.5,
+        "positives_mean": 2230.9444444444443,
+        "controls_median": 382.0,
+        "controls_mean": 1031.3818181818183,
+        "mannwhitney_p": 0.26164397307994247,
+        "n_pos": 18,
+        "n_ctrl": 55
+      },
+      "vol_wiki_present": {
+        "positives_median": 1.0,
+        "positives_mean": 0.7222222222222222,
+        "controls_median": 1.0,
+        "controls_mean": 0.6909090909090909,
+        "mannwhitney_p": 0.80914333541164,
+        "n_pos": 18,
+        "n_ctrl": 55
+      },
+      "vol_ngo_items": {
+        "positives_median": 0.0,
+        "positives_mean": 0.6111111111111112,
+        "controls_median": 0.0,
+        "controls_mean": 6.927272727272728,
+        "mannwhitney_p": 0.4675321917982519,
+        "n_pos": 18,
+        "n_ctrl": 55
+      },
+      "vol_owned_sentences": {
+        "positives_median": 51.0,
+        "positives_mean": 80.77777777777777,
+        "controls_median": 94.0,
+        "controls_mean": 118.72727272727273,
+        "mannwhitney_p": 0.33697434434794094,
+        "n_pos": 18,
+        "n_ctrl": 55
+      },
+      "n_claims": {
+        "positives_median": 18.0,
+        "positives_mean": 22.333333333333332,
+        "controls_median": 19.0,
+        "controls_mean": 25.130434782608695,
+        "mannwhitney_p": 0.7203160023768922,
+        "n_pos": 9,
+        "n_ctrl": 23
+      },
+      "n_evidence": {
+        "positives_median": 47.0,
+        "positives_mean": 123.66666666666667,
+        "controls_median": 28.0,
+        "controls_mean": 95.82608695652173,
+        "mannwhitney_p": 0.6904217605932469,
+        "n_pos": 9,
+        "n_ctrl": 23
+      }
+    },
+    "dt_vs_volume_spearman": {
+      "log_vol_evidence_primary": {
+        "spearman_rho": 0.2828857014108833,
+        "p": 0.11669107783238843
+      },
+      "log_vol_wiki_words": {
+        "spearman_rho": 0.24892310616872695,
+        "p": 0.16949255013349718
+      },
+      "vol_ngo_items": {
+        "spearman_rho": 0.3920227437711853,
+        "p": 0.02648256102504227
+      }
+    },
+    "dt_new_residualised_on_volume": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.27053140096618356,
+      "auprc": 0.21584951586372247,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.0966183574879227,
+        0.4734299516908212
+      ],
+      "auprc_ci": [
+        0.19484352635440821,
+        0.3499780683067795
+      ],
+      "perm_p_one_sided": 0.979004199160168
+    },
+    "volume_plus_dt_loeo": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.5603864734299517,
+      "auprc": 0.31909895927181786,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.357487922705314,
+        0.7632850241545893
+      ],
+      "auprc_ci": [
+        0.2532464740468846,
+        0.5627349828820415
+      ],
+      "perm_p_one_sided": 0.3057388522295541
+    },
+    "delong_volume_plus_dt_vs_volume": {
+      "auc1": 0.5603864734299517,
+      "auc2": 0.39130434782608703,
+      "diff": 0.1690821256038647,
+      "z": 1.4228721747074997,
+      "p": 0.15477321381540232
+    }
+  },
+  "metrics": {
+    "dt_new": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.29951690821256033,
+      "auprc": 0.22265178661917792,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.11594202898550726,
+        0.4977053140096612
+      ],
+      "auprc_ci": [
+        0.19932729279800535,
+        0.3454176077545643
+      ],
+      "perm_p_one_sided": 0.9632073585282943
+    },
+    "dt_v1": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.6473429951690821,
+      "auprc": 0.5170600711548987,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.3961352657004831,
+        0.8793478260869558
+      ],
+      "auprc_ci": [
+        0.31412978651977597,
+        0.8038359788359785
+      ],
+      "perm_p_one_sided": 0.10617876424715057
+    },
+    "dt_v1_prosus": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.6328502415458938,
+      "auprc": 0.40728659444661974,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.4009661835748792,
+        0.8405797101449275
+      ],
+      "auprc_ci": [
+        0.28724264813950273,
+        0.7210412630977144
+      ],
+      "perm_p_one_sided": 0.132373525294941
+    },
+    "pilot_trust_gap": {
+      "n": 16,
+      "n_pos": 5,
+      "auroc": 0.5454545454545454,
+      "auprc": 0.4908225108225108,
+      "prevalence": 0.3125,
+      "auroc_ci": [
+        0.23636363636363636,
+        0.8363636363636364
+      ],
+      "auprc_ci": [
+        0.27575757575757576,
+        0.8111904761904757
+      ],
+      "perm_p_one_sided": 0.4097180563887223
+    },
+    "lm_neg_ev": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.6135265700483091,
+      "auprc": 0.4049328232013205,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.391304347826087,
+        0.8019323671497585
+      ],
+      "auprc_ci": [
+        0.280979030530661,
+        0.7123907433343704
+      ],
+      "perm_p_one_sided": 0.1783643271345731
+    },
+    "vader_gap": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.6183574879227053,
+      "auprc": 0.45440087145969504,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.3961352657004831,
+        0.821256038647343
+      ],
+      "auprc_ci": [
+        0.28154186700239325,
+        0.7305738474488473
+      ],
+      "perm_p_one_sided": 0.15636872625474904
+    },
+    "tfidf_dist": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.6231884057971014,
+      "auprc": 0.4528393931171709,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.3960144927536231,
+        0.8310386473429945
+      ],
+      "auprc_ci": [
+        0.28325014478390914,
+        0.709600361965558
+      ],
+      "perm_p_one_sided": 0.14757048590281943
+    },
+    "cos_dist_bge": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.6859903381642511,
+      "auprc": 0.43349046015712683,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.48792270531400966,
+        0.8599033816425121
+      ],
+      "auprc_ci": [
+        0.3117876010155422,
+        0.755297619047619
+      ],
+      "perm_p_one_sided": 0.05378924215156969
+    },
+    "cos_dist_minilm": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.714975845410628,
+      "auprc": 0.44723009379872125,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.5265700483091788,
+        0.8792270531400965
+      ],
+      "auprc_ci": [
+        0.33109158107687525,
+        0.7565651709401705
+      ],
+      "perm_p_one_sided": 0.03279344131173765
+    },
+    "maxcon_uncal": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.2898550724637681,
+      "auprc": 0.22166596635945296,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.10628019323671502,
+        0.49275362318840576
+      ],
+      "auprc_ci": [
+        0.19789982605114118,
+        0.35492171717171705
+      ],
+      "perm_p_one_sided": 0.9692061587682463
+    },
+    "adv_share": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.4879227053140096,
+      "auprc": 0.2791786916786917,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.2898550724637681,
+        0.6908212560386473
+      ],
+      "auprc_ci": [
+        0.23782524120759416,
+        0.5045158164275809
+      ],
+      "perm_p_one_sided": 0.5470905818836233
+    },
+    "log_volume": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.5483091787439613,
+      "auprc": 0.3733495670995671,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.30428743961352656,
+        0.7899154589371977
+      ],
+      "auprc_ci": [
+        0.2529566748837582,
+        0.6775015113321564
+      ],
+      "perm_p_one_sided": 0.35272945410917816
+    },
+    "log_vol_evidence_primary": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.5483091787439613,
+      "auprc": 0.3733495670995671,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.30428743961352656,
+        0.7899154589371977
+      ],
+      "auprc_ci": [
+        0.2529566748837582,
+        0.6775015113321564
+      ],
+      "perm_p_one_sided": 0.35272945410917816
+    },
+    "log_vol_wiki_words": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.5676328502415459,
+      "auprc": 0.44981416741705954,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.3188405797101449,
+        0.8164251207729468
+      ],
+      "auprc_ci": [
+        0.26556647279960643,
+        0.7383910677445158
+      ],
+      "perm_p_one_sided": 0.2933413317336533
+    },
+    "volume_stacking_loeo": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.391304347826087,
+      "auprc": 0.24623418245620304,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.2028985507246377,
+        0.5942028985507246
+      ],
+      "auprc_ci": [
+        0.21312590866407977,
+        0.3673034766804116
+      ],
+      "perm_p_one_sided": 0.8254349130173965
+    },
+    "stacking_loeo": {
+      "n": 16,
+      "n_pos": 5,
+      "auroc": 0.38181818181818183,
+      "auprc": 0.29296703296703297,
+      "prevalence": 0.3125,
+      "auroc_ci": [
+        0.1090909090909091,
+        0.6727272727272727
+      ],
+      "auprc_ci": [
+        0.24345238095238092,
+        0.5500811688311684
+      ],
+      "perm_p_one_sided": 0.7670465906818636
+    },
+    "dt_new_with_gdelt": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.29951690821256033,
+      "auprc": 0.22265178661917792,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.11594202898550726,
+        0.4977053140096612
+      ],
+      "auprc_ci": [
+        0.19932729279800535,
+        0.3454176077545643
+      ],
+      "perm_p_one_sided": 0.9632073585282943
+    },
+    "dt_new_main_plus_topics": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.29951690821256033,
+      "auprc": 0.22265178661917792,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.11594202898550726,
+        0.4977053140096612
+      ],
+      "auprc_ci": [
+        0.19932729279800535,
+        0.3454176077545643
+      ],
+      "perm_p_one_sided": 0.9632073585282943
+    },
+    "dt_new_no_gate": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.35748792270531404,
+      "auprc": 0.2394248703970926,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.1690821256038647,
+        0.5845410628019323
+      ],
+      "auprc_ci": [
+        0.2056045739977662,
+        0.3829959207459207
+      ],
+      "perm_p_one_sided": 0.8948210357928414
+    },
+    "dt_new_k1": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.18357487922705312,
+      "auprc": 0.19458744177937531,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.05797101449275363,
+        0.3429951690821256
+      ],
+      "auprc_ci": [
+        0.1868537344381633,
+        0.25877777270328417
+      ],
+      "perm_p_one_sided": 0.999000199960008
+    },
+    "dt_new_k3": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.28502415458937197,
+      "auprc": 0.2162143968484548,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.11594202898550726,
+        0.4734299516908212
+      ],
+      "auprc_ci": [
+        0.19838456377224495,
+        0.3147992846525454
+      ],
+      "perm_p_one_sided": 0.9722055588882224
+    },
+    "dt_new_max": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.31400966183574874,
+      "auprc": 0.2351598349106503,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.12077294685990339,
+        0.5314009661835749
+      ],
+      "auprc_ci": [
+        0.20185711505526185,
+        0.41589847121007495
+      ],
+      "perm_p_one_sided": 0.948010397920416
+    },
+    "dt_new_top5": {
+      "n": 32,
+      "n_pos": 9,
+      "auroc": 0.3381642512077294,
+      "auprc": 0.29213096644318537,
+      "prevalence": 0.28125,
+      "auroc_ci": [
+        0.11594202898550726,
+        0.5749999999999994
+      ],
+      "auprc_ci": [
+        0.20406597749550368,
+        0.5646848259897825
+      ],
+      "perm_p_one_sided": 0.9220155968806238
+    }
+  },
+  "delong_vs_primary": {
+    "dt_v1": {
+      "auc1": 0.2995169082125604,
+      "auc2": 0.6473429951690822,
+      "diff": -0.34782608695652184,
+      "z": -2.2840408039619735,
+      "p": 0.02236913299704699,
+      "p_holm": 0.24606046296751688
+    },
+    "dt_v1_prosus": {
+      "auc1": 0.2995169082125604,
+      "auc2": 0.6328502415458939,
+      "diff": -0.3333333333333335,
+      "z": -2.449735332044361,
+      "p": 0.014296125499714407,
+      "p_holm": 0.18584963149628728
+    },
+    "pilot_trust_gap": {
+      "auc1": 0.2,
+      "auc2": 0.5454545454545455,
+      "diff": -0.3454545454545455,
+      "z": -1.8840530381443104,
+      "p": 0.05955780162225109,
+      "p_holm": 0.5360202146002598
+    },
+    "lm_neg_ev": {
+      "auc1": 0.2995169082125604,
+      "auc2": 0.6135265700483092,
+      "diff": -0.31400966183574885,
+      "z": -2.6070247307549774,
+      "p": 0.009133276349829156,
+      "p_holm": 0.12786586889760818
+    },
+    "vader_gap": {
+      "auc1": 0.2995169082125604,
+      "auc2": 0.6183574879227053,
+      "diff": -0.3188405797101449,
+      "z": -2.139046754944394,
+      "p": 0.032431881963269696,
+      "p_holm": 0.32431881963269693
+    },
+    "tfidf_dist": {
+      "auc1": 0.2995169082125604,
+      "auc2": 0.6231884057971014,
+      "diff": -0.32367149758454106,
+      "z": -1.8198668143131862,
+      "p": 0.06877928973853031,
+      "p_holm": 0.5502343179082425
+    },
+    "cos_dist_bge": {
+      "auc1": 0.2995169082125604,
+      "auc2": 0.6859903381642513,
+      "diff": -0.38647342995169087,
+      "z": -2.412888537611882,
+      "p": 0.015826658753269246,
+      "p_holm": 0.18991990503923095
+    },
+    "cos_dist_minilm": {
+      "auc1": 0.2995169082125604,
+      "auc2": 0.714975845410628,
+      "diff": -0.4154589371980676,
+      "z": -2.950564690990461,
+      "p": 0.0031719361239598417,
+      "p_holm": 0.047579041859397625
+    },
+    "maxcon_uncal": {
+      "auc1": 0.2995169082125604,
+      "auc2": 0.28985507246376807,
+      "diff": 0.009661835748792313,
+      "z": 0.2920125302610457,
+      "p": 0.7702770435504334,
+      "p_holm": 1.0
+    },
+    "adv_share": {
+      "auc1": 0.2995169082125604,
+      "auc2": 0.4879227053140096,
+      "diff": -0.18840579710144922,
+      "z": -1.4295255556651207,
+      "p": 0.15285323511346388,
+      "p_holm": 0.6114129404538555
+    },
+    "log_volume": {
+      "auc1": 0.2995169082125604,
+      "auc2": 0.5483091787439613,
+      "diff": -0.24879227053140096,
+      "z": -1.7832870057265322,
+      "p": 0.07453959555924469,
+      "p_holm": 0.5502343179082425
+    },
+    "log_vol_evidence_primary": {
+      "auc1": 0.2995169082125604,
+      "auc2": 0.5483091787439613,
+      "diff": -0.24879227053140096,
+      "z": -1.7832870057265322,
+      "p": 0.07453959555924469,
+      "p_holm": 0.5502343179082425
+    },
+    "log_vol_wiki_words": {
+      "auc1": 0.2995169082125604,
+      "auc2": 0.567632850241546,
+      "diff": -0.2681159420289856,
+      "z": -1.802577809385366,
+      "p": 0.07145454463532598,
+      "p_holm": 0.5502343179082425
+    },
+    "volume_stacking_loeo": {
+      "auc1": 0.2995169082125604,
+      "auc2": 0.39130434782608703,
+      "diff": -0.09178743961352664,
+      "z": -0.6992704696717552,
+      "p": 0.4843830181847819,
+      "p_holm": 1.0
+    },
+    "stacking_loeo": {
+      "auc1": 0.2,
+      "auc2": 0.38181818181818183,
+      "diff": -0.18181818181818182,
+      "z": -0.8710484150874759,
+      "p": 0.38372771836367237,
+      "p_holm": 1.0
+    }
+  },
+  "repeated_cv": {
+    "dt_new": {
+      "mean": 0.3023809523809524,
+      "sd": 0.1876679681723542,
+      "n_folds": 15
+    },
+    "dt_v1": {
+      "mean": 0.6273809523809525,
+      "sd": 0.16033275448477083,
+      "n_folds": 15
+    },
+    "dt_v1_prosus": {
+      "mean": 0.6214285714285714,
+      "sd": 0.16216902702690966,
+      "n_folds": 15
+    },
+    "pilot_trust_gap": {
+      "mean": 0.5583333333333333,
+      "sd": 0.2557862140569489,
+      "n_folds": 15
+    },
+    "lm_neg_ev": {
+      "mean": 0.6011904761904762,
+      "sd": 0.22683849172517062,
+      "n_folds": 15
+    },
+    "vader_gap": {
+      "mean": 0.6198412698412699,
+      "sd": 0.13537795975677233,
+      "n_folds": 15
+    },
+    "tfidf_dist": {
+      "mean": 0.6476190476190475,
+      "sd": 0.19569539525167198,
+      "n_folds": 15
+    },
+    "cos_dist_bge": {
+      "mean": 0.7142857142857142,
+      "sd": 0.15803062977843801,
+      "n_folds": 15
+    },
+    "cos_dist_minilm": {
+      "mean": 0.7059523809523809,
+      "sd": 0.15539509401707002,
+      "n_folds": 15
+    },
+    "maxcon_uncal": {
+      "mean": 0.29484126984126985,
+      "sd": 0.17604313720506823,
+      "n_folds": 15
+    },
+    "adv_share": {
+      "mean": 0.4916666666666666,
+      "sd": 0.1520572467875684,
+      "n_folds": 15
+    },
+    "log_volume": {
+      "mean": 0.5412698412698413,
+      "sd": 0.2548869085316183,
+      "n_folds": 15
+    },
+    "log_vol_evidence_primary": {
+      "mean": 0.5412698412698413,
+      "sd": 0.2548869085316183,
+      "n_folds": 15
+    },
+    "log_vol_wiki_words": {
+      "mean": 0.5561507936507937,
+      "sd": 0.2501084623265068,
+      "n_folds": 15
+    },
+    "volume_stacking_loeo": {
+      "mean": 0.38452380952380955,
+      "sd": 0.10821927164224542,
+      "n_folds": 15
+    }
+  },
+  "operating_points": {
+    "dt_new": {
+      "top_decile": {
+        "threshold": 0.2065276792305262,
+        "flagged": 4,
+        "tp": 0,
+        "fp": 4,
+        "fn": 9,
+        "precision": 0.0,
+        "recall": 0.0,
+        "lead_times": []
+      },
+      "cost_weighted_loeo": {
+        "flagged": 31,
+        "tp": 8,
+        "fp": 23,
+        "fn": 1,
+        "precision": 0.25806451612903225,
+        "recall": 0.8888888888888888,
+        "cost_fn": 5.0,
+        "cost_fp": 1.0,
+        "lead_times": [
+          {
+            "entity": "bny_mellon_im",
+            "months_tau_to_e": 12.0,
+            "months_tau_to_final_order": 12.0
+          },
+          {
+            "entity": "gsam",
+            "months_tau_to_e": 12.0,
+            "months_tau_to_final_order": 17.4
+          },
+          {
+            "entity": "wisdomtree",
+            "months_tau_to_e": 12.0,
+            "months_tau_to_final_order": 14.5
+          },
+          {
+            "entity": "invesco",
+            "months_tau_to_e": 12.0,
+            "months_tau_to_final_order": 12.0
+          },
+          {
+            "entity": "hsbc_uk",
+            "months_tau_to_e": 12.0,
+            "months_tau_to_final_order": 12.0
+          },
+          {
+            "entity": "mercer_super",
+            "months_tau_to_e": 12.0,
+            "months_tau_to_final_order": 29.1
+          },
+          {
+            "entity": "diversa",
+            "months_tau_to_e": 12.0,
+            "months_tau_to_final_order": 12.0
+          },
+          {
+            "entity": "morningstar_au",
+            "months_tau_to_e": 12.1,
+            "months_tau_to_final_order": 12.1
+          }
+        ]
+      }
+    },
+    "dt_v1": {
+      "top_decile": {
+        "threshold": 0.3773679298255363,
+        "flagged": 4,
+        "tp": 1,
+        "fp": 3,
+        "fn": 8,
+        "precision": 0.25,
+        "recall": 0.1111111111111111,
+        "lead_times": [
+          {
+            "entity": "gsam",
+            "months_tau_to_e": 12.0,
+            "months_tau_to_final_order": 17.4
+          }
+        ]
+      },
+      "cost_weighted_loeo": {
+        "flagged": 8,
+        "tp": 5,
+        "fp": 3,
+        "fn": 4,
+        "precision": 0.625,
+        "recall": 0.5555555555555556,
+        "cost_fn": 5.0,
+        "cost_fp": 1.0,
+        "lead_times": [
+          {
+            "entity": "bny_mellon_im",
+            "months_tau_to_e": 12.0,
+            "months_tau_to_final_order": 12.0
+          },
+          {
+            "entity": "gsam",
+            "months_tau_to_e": 12.0,
+            "months_tau_to_final_order": 17.4
+          },
+          {
+            "entity": "wisdomtree",
+            "months_tau_to_e": 12.0,
+            "months_tau_to_final_order": 14.5
+          },
+          {
+            "entity": "invesco",
+            "months_tau_to_e": 12.0,
+            "months_tau_to_final_order": 12.0
+          },
+          {
+            "entity": "hsbc_uk",
+            "months_tau_to_e": 12.0,
+            "months_tau_to_final_order": 12.0
+          }
+        ]
+      }
+    }
+  },
+  "by_case_type": {
+    "fund_disclosure/compliance": {
+      "n": 18,
+      "n_pos": 6,
+      "dt_new": 0.3333333333333333,
+      "dt_v1": 0.6388888888888888,
+      "maxcon_uncal": 0.29166666666666663,
+      "dt_new_auroc_ci": [
+        0.08333333333333337,
+        0.6111111111111112
+      ]
+    },
+    "marketing_claim": {
+      "n": 14,
+      "n_pos": 3,
+      "dt_new": 0.2424242424242424,
+      "dt_v1": 0.6666666666666666,
+      "maxcon_uncal": 0.2727272727272727,
+      "dt_new_auroc_ci": [
+        0.0,
+        0.6060606060606061
+      ]
+    }
+  },
+  "by_region": {
+    "AU": {
+      "n": 15,
+      "n_pos": 4,
+      "dt_new_auroc": 0.20454545454545453
+    },
+    "NL": {
+      "n": 2,
+      "n_pos": 0,
+      "dt_new_auroc": null
+    },
+    "UK": {
+      "n": 4,
+      "n_pos": 1,
+      "dt_new_auroc": 0.0
+    },
+    "US": {
+      "n": 11,
+      "n_pos": 4,
+      "dt_new_auroc": 0.42857142857142855
+    }
+  },
+  "matched_sets": {
+    "n_sets": 7,
+    "mean_frac_controls_below": 0.3333333333333333,
+    "sets": [
+      {
+        "case": "asa_hsbc",
+        "n_controls": 3,
+        "frac_controls_below": 0.0
+      },
+      {
+        "case": "asic_hesta",
+        "n_controls": 3,
+        "frac_controls_below": 0.0
+      },
+      {
+        "case": "asic_mercer",
+        "n_controls": 1,
+        "frac_controls_below": 0.0
+      },
+      {
+        "case": "asic_morningstar",
+        "n_controls": 3,
+        "frac_controls_below": 0.3333333333333333
+      },
+      {
+        "case": "sec_gsam",
+        "n_controls": 2,
+        "frac_controls_below": 0.0
+      },
+      {
+        "case": "sec_invesco",
+        "n_controls": 2,
+        "frac_controls_below": 1.0
+      },
+      {
+        "case": "sec_wisdomtree",
+        "n_controls": 1,
+        "frac_controls_below": 1.0
+      }
+    ],
+    "wilcoxon_vs_0.5_p_one_sided": 0.890625
+  },
+  "confound": {
+    "query": {},
+    "vocab": {
+      "pilot_trust": {
+        "eta2_entity": 0.3699083162945921,
+        "eta2_topic": 0.555678056615136,
+        "eta2_residual": 0.07441362709027186,
+        "p_entity": 0.02686912553276052,
+        "p_topic": 7.895288294556591e-06,
+        "n_cells": 31,
+        "n_entities": 18,
+        "eta2_entity_ci": [
+          0.1478478215163155,
+          0.6141189808588539
+        ],
+        "eta2_topic_ci": [
+          0.3169205333552869,
+          0.7798365489611894
+        ],
+        "topic_minus_entity_ci": [
+          -0.29450415841067984,
+          0.6301111524766098
+        ],
+        "mixed": {
+          "var_entity": 0.028008519869543308,
+          "var_topic": 0.15234395507647422,
+          "var_residual": 0.02178956425000526,
+          "share_entity": 0.1385586094853959,
+          "share_topic": 0.7536480569919553
+        },
+        "topic_means": {
+          "adversarial": -0.0566,
+          "neutral_esg": 0.6723,
+          "offtopic_neutral": 0.4143
+        }
+      },
+      "dt_v1": {
+        "eta2_entity": 0.5950762269534791,
+        "eta2_topic": 0.3151281345700413,
+        "eta2_residual": 0.08979563847647967,
+        "p_entity": 0.009037786030134169,
+        "p_topic": 0.0002525520064617728,
+        "n_cells": 31,
+        "n_entities": 18,
+        "eta2_entity_ci": [
+          0.3181899930555342,
+          0.7951138546437755
+        ],
+        "eta2_topic_ci": [
+          0.16920652937932568,
+          0.570691955220541
+        ],
+        "topic_minus_entity_ci": [
+          -0.6253826085483025,
+          0.27015057592607544
+        ],
+        "mixed": {
+          "var_entity": 0.043719914728982116,
+          "var_topic": 0.048471070296362544,
+          "var_residual": 0.02139206239271166,
+          "share_entity": 0.3849158454788206,
+          "share_topic": 0.4267456402887205
+        },
+        "topic_means": {
+          "adversarial": 0.5663,
+          "neutral_esg": 0.2212,
+          "offtopic_neutral": 0.1923
+        }
+      },
+      "dt_new": {
+        "eta2_entity": 0.5767536060485215,
+        "eta2_topic": 0.1479249665756228,
+        "eta2_residual": 0.2753214273758557,
+        "p_entity": 0.3086963299536088,
+        "p_topic": 0.09394141598236769,
+        "n_cells": 31,
+        "n_entities": 18,
+        "eta2_entity_ci": [
+          0.35262477355195726,
+          0.8138396845574768
+        ],
+        "eta2_topic_ci": [
+          0.0182817137984624,
+          0.35737419054163294
+        ],
+        "topic_minus_entity_ci": [
+          -0.7734439173583407,
+          -0.01874237270441267
+        ],
+        "mixed": {
+          "var_entity": 0.0024308128895114273,
+          "var_topic": 0.0019019023739102695,
+          "var_residual": 0.006196613839675626,
+          "share_entity": 0.23086113708767786,
+          "share_topic": 0.18062901779286233
+        },
+        "topic_means": {
+          "adversarial": 0.1252,
+          "neutral_esg": 0.0197,
+          "offtopic_neutral": 0.0446
+        }
+      }
+    }
+  },
+  "labels": {
+    "dt_v1": "\u0394T-v1 (FinBERT-tone sentiment gap)",
+    "dt_v1_prosus": "\u0394T-v1 (ProsusAI FinBERT gap)",
+    "pilot_trust_gap": "Pilot zero-shot trust-index gap (BART-MNLI)",
+    "lm_neg_ev": "LM negativity of evidence",
+    "vader_gap": "VADER polarity gap",
+    "tfidf_dist": "TF-IDF cosine distance",
+    "cos_dist_bge": "bge-small cosine distance (old Eq. 3)",
+    "cos_dist_minilm": "MiniLM cosine distance (old Eq. 3)",
+    "maxcon_uncal": "Zero-shot NLI max-contradiction (uncalibrated)",
+    "adv_share": "Adversarial-news share",
+    "log_volume": "Log evidence volume (all retrieved items)",
+    "log_vol_evidence_primary": "Volume only: log number of retained evidence items (addition)",
+    "log_vol_wiki_words": "Volume only: log Wikipedia article length before \u03c4 (addition)",
+    "volume_stacking_loeo": "Volume only: stacking of volume measures, nested LOEO (addition)",
+    "stacking_loeo": "Supervised stacking of baselines (nested LOEO)",
+    "dt_new_with_gdelt": "\u0394T-new ablation: + GDELT entity-name items (sensitivity)",
+    "dt_new_neutral_only": "\u0394T-new ablation: neutral ESG queries only",
+    "dt_new_adversarial_only": "\u0394T-new ablation: adversarial queries only",
+    "dt_new_topic_both": "\u0394T-new ablation: neutral + adversarial queries",
+    "dt_new_main_plus_topics": "\u0394T-new ablation: main pool + topic queries",
+    "dt_new": "\u0394T-new (proposed)",
+    "dt_new_no_gate": "\u0394T-new ablation: claim gate off (random owned sentences)",
+    "dt_new_k1": "\u0394T-new ablation: k = 1 evidence item",
+    "dt_new_k3": "\u0394T-new ablation: k = 3 evidence items",
+    "dt_new_max": "\u0394T-new exploratory: max over claims",
+    "dt_new_top5": "\u0394T-new exploratory: mean of top-5 claims"
+  }
+}

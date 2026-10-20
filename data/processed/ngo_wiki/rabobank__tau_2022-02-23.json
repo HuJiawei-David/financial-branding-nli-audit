@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Rabobank",
+  "capture": "20211222135358",
+  "revision_id": 1058693627,
+  "revision_timestamp": "2021-12-05T02:07:29Z",
+  "n": 168,
+  "chars": 18481,
+  "words": 2839
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "banktrack": {
+    "pages": 1,
+    "items": 149
+   },
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

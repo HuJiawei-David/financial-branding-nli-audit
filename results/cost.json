@@ -1,0 +1,40 @@
+{
+  "device": "mps",
+  "workload_pairs": 512,
+  "nominal_watts_assumption": 20.0,
+  "components": {
+    "nli_xsmall_mps": {
+      "pairs": 512,
+      "seconds": 9.466208219528198,
+      "pairs_per_s": 54.087126347355834
+    },
+    "nli_base_mps": {
+      "pairs": 512,
+      "seconds": 18.461026906967163,
+      "pairs_per_s": 27.734101823272464
+    },
+    "nli_large_mps": {
+      "pairs": 512,
+      "seconds": 52.744425773620605,
+      "pairs_per_s": 9.70718692051947
+    },
+    "nli_base_cpu": {
+      "pairs": 128,
+      "seconds": 40.06200408935547,
+      "pairs_per_s": 3.195047349965445
+    },
+    "embed_bge": {
+      "sentences": 1024,
+      "seconds": 4.637660980224609,
+      "sent_per_s": 220.80096073568663
+    }
+  },
+  "peak_rss_mb": 966.361088,
+  "per_institution": {
+    "median_claims": 19.5,
+    "median_evidence": 39.0,
+    "seconds": 6.857838651398197,
+    "energy_wh": 0.038099103618878874,
+    "institutions_per_hour": 524.9467336572611
+  }
+}

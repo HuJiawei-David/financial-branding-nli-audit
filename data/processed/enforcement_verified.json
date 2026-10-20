@@ -1,0 +1,654 @@
+[
+  {
+    "id": "sec_bny_mellon",
+    "entity": "BNY Mellon Investment Adviser",
+    "regulator": "US SEC",
+    "urls": [
+      "https://web.archive.org/web/20240603154813id_/https://www.sec.gov/news/press-release/2022-86"
+    ],
+    "case_type": "fund_disclosure/compliance",
+    "entity_terms": [
+      "BNY Mellon"
+    ],
+    "first_regulator_action_date": "2022-05-23",
+    "final_order_date": "2022-05-23",
+    "date_evidence": "May 23, 2022",
+    "amount_evidence": "$1.5 million",
+    "amount": "USD 1.5m",
+    "quote_must_contain": "had undergone an ESG quality review",
+    "search_names": [
+      "BNY Mellon"
+    ],
+    "docs": [
+      {
+        "url": "https://web.archive.org/web/20240603154813id_/https://www.sec.gov/news/press-release/2022-86",
+        "status": 200,
+        "chars": 3050
+      }
+    ],
+    "quote": "The SEC\u2019s order finds that, from July 2018 to September 2021, BNY Mellon Investment Adviser represented or implied in various statements that all investments in [\u2026]",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "sec_gsam",
+    "entity": "Goldman Sachs Asset Management",
+    "regulator": "US SEC",
+    "urls": [
+      "https://web.archive.org/web/20240614190917id_/https://www.sec.gov/news/press-release/2022-209"
+    ],
+    "case_type": "fund_disclosure/compliance",
+    "entity_terms": [
+      "GSAM",
+      "Goldman"
+    ],
+    "first_regulator_action_date": "2022-11-22",
+    "final_order_date": "2022-11-22",
+    "date_evidence": "Nov. 22, 2022",
+    "amount_evidence": "$4 million",
+    "amount": "USD 4m",
+    "search_names": [
+      "Goldman Sachs Asset Management",
+      "Goldman Sachs"
+    ],
+    "docs": [
+      {
+        "url": "https://web.archive.org/web/20240614190917id_/https://www.sec.gov/news/press-release/2022-209",
+        "status": 200,
+        "chars": 3287
+      }
+    ],
+    "quote": "(GSAM) for policies and procedures failures involving two mutual funds and one separately managed account strategy marketed as Environmental, Social, and Governance (ESG) investments.",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "sec_dws",
+    "entity": "DWS Group",
+    "regulator": "US SEC",
+    "urls": [
+      "https://web.archive.org/web/20240305150147id_/https://www.sec.gov/news/press-release/2023-194"
+    ],
+    "case_type": "fund_disclosure/compliance",
+    "entity_terms": [
+      "DWS",
+      "DIMA"
+    ],
+    "first_regulator_action_date": "2023-09-25",
+    "final_order_date": "2023-09-25",
+    "date_evidence": "Sept. 25, 2023",
+    "amount_evidence": "$19 million",
+    "amount": "USD 19m (ESG; USD 25m incl. AML)",
+    "quote_must_contain": "DIMA made materially misleading statements about its controls for incorporating ESG factors",
+    "search_names": [
+      "DWS"
+    ],
+    "docs": [
+      {
+        "url": "https://web.archive.org/web/20240305150147id_/https://www.sec.gov/news/press-release/2023-194",
+        "status": 200,
+        "chars": 4290
+      }
+    ],
+    "quote": "In the second enforcement action, the SEC\u2019s order finds that DIMA made materially misleading statements about its controls for incorporating ESG factors into research and [\u2026]",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "sec_wisdomtree",
+    "entity": "WisdomTree",
+    "regulator": "US SEC",
+    "urls": [
+      "https://web.archive.org/web/20260620101442id_/https://www.sec.gov/newsroom/press-releases/2024-173"
+    ],
+    "case_type": "fund_disclosure/compliance",
+    "entity_terms": [
+      "WisdomTree"
+    ],
+    "first_regulator_action_date": "2024-10-21",
+    "final_order_date": "2024-10-21",
+    "date_evidence": "Oct. 21, 2024",
+    "amount_evidence": "$4 million",
+    "amount": "USD 4m",
+    "search_names": [
+      "WisdomTree"
+    ],
+    "docs": [
+      {
+        "url": "https://web.archive.org/web/20260620101442id_/https://www.sec.gov/newsroom/press-releases/2024-173",
+        "status": 200,
+        "chars": 2998
+      }
+    ],
+    "quote": "According to the SEC\u2019s order, WisdomTree used data from third-party vendors that did not screen out all companies involved in fossil fuel and tobacco-related activities.",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "sec_invesco",
+    "entity": "Invesco",
+    "regulator": "US SEC",
+    "urls": [
+      "wayback:www.sec.gov/newsroom/press-releases/2024-179"
+    ],
+    "case_type": "fund_disclosure/compliance",
+    "entity_terms": [
+      "Invesco"
+    ],
+    "first_regulator_action_date": "2024-11-08",
+    "final_order_date": "2024-11-08",
+    "date_evidence": "Nov. 8, 2024",
+    "amount_evidence": "$17.5 million",
+    "amount": "USD 17.5m",
+    "search_names": [
+      "Invesco"
+    ],
+    "docs": [
+      {
+        "url": "https://web.archive.org/web/20250916110910id_/https://www.sec.gov/newsroom/press-releases/2024-179",
+        "status": 200,
+        "chars": 2074
+      }
+    ],
+    "quote": "According to the SEC\u2019s order, from 2020 to 2022, Invesco told clients and stated in marketing materials that between 70 and 94 percent of its [\u2026]",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "asa_hsbc",
+    "entity": "HSBC UK",
+    "regulator": "UK ASA",
+    "urls": [
+      "https://www.asa.org.uk/rulings/hsbc-uk-bank-plc-g21-1127656-hsbc-uk-bank-plc.html"
+    ],
+    "case_type": "marketing_claim",
+    "entity_terms": [
+      "HSBC"
+    ],
+    "first_regulator_action_date": "2022-10-19",
+    "final_order_date": "2022-10-19",
+    "date_evidence": "19 October 2022",
+    "amount": "none (ruling)",
+    "search_names": [
+      "HSBC"
+    ],
+    "docs": [
+      {
+        "url": "https://www.asa.org.uk/rulings/hsbc-uk-bank-plc-g21-1127656-hsbc-uk-bank-plc.html",
+        "status": 200,
+        "chars": 11074
+      }
+    ],
+    "quote": "However, we did not consider that meant that consumers would understand the intricacies of transitioning to net zero, and would not expect that HSBC, in [\u2026]",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "rcc_ing",
+    "entity": "ING",
+    "regulator": "NL Reclame Code Commissie",
+    "urls": [
+      "https://www.reclamecode.nl/uitspraak/?uitspraakId=433506"
+    ],
+    "case_type": "marketing_claim",
+    "entity_terms": [
+      "ING"
+    ],
+    "first_regulator_action_date": "2023-05-11",
+    "final_order_date": "2023-05-11",
+    "date_evidence": "11-05-2023",
+    "amount": "none (ruling)",
+    "quote_must_contain": "ontbreken van essenti\u00eble informatie over de bijdrage van ING",
+    "search_names": [
+      "ING"
+    ],
+    "docs": [
+      {
+        "url": "https://www.reclamecode.nl/uitspraak/?uitspraakId=433506",
+        "status": 200,
+        "chars": 10214
+      }
+    ],
+    "quote": "Er is immers sprake van het ontbreken van essenti\u00eble informatie over de bijdrage van ING aan het handhaven en bevorderen van een schoon en veilig [\u2026]",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "asic_mercer",
+    "entity": "Mercer Super",
+    "regulator": "AU ASIC",
+    "urls": [
+      "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-043mr-asic-launches-first-court-proceedings-alleging-greenwashing/",
+      "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-173mr-asic-s-first-greenwashing-case-results-in-landmark-113-million-penalty-for-mercer"
+    ],
+    "case_type": "marketing_claim",
+    "entity_terms": [
+      "Mercer"
+    ],
+    "first_regulator_action_date": "2023-02-28",
+    "final_order_date": "2024-08-02",
+    "date_evidence": "2023-02-28",
+    "amount_evidence": "$11.3 million",
+    "amount": "AUD 11.3m",
+    "search_names": [
+      "Mercer"
+    ],
+    "docs": [
+      {
+        "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-043mr-asic-launches-first-court-proceedings-alleging-greenwashing/",
+        "status": 200,
+        "chars": 4591
+      },
+      {
+        "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-173mr-asic-s-first-greenwashing-case-results-in-landmark-113-million-penalty-for-mercer",
+        "status": 200,
+        "chars": 4169
+      }
+    ],
+    "quote": "ASIC has launched its first court action against alleged greenwashing conduct, commencing civil penalty proceedings in the Federal Court against Mercer Superannuation (Australia) Limited (Mercer) [\u2026]",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "asic_vanguard",
+    "entity": "Vanguard Investments Australia",
+    "regulator": "AU ASIC",
+    "urls": [
+      "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2022-releases/22-336mr-asic-issues-infringement-notices-against-investment-manager-for-greenwashing",
+      "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-196mr-asic-commences-greenwashing-case-against-vanguard-investments-australia/",
+      "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-213mr-asic-s-vanguard-greenwashing-action-results-in-record-12-9-million-penalty/"
+    ],
+    "case_type": "fund_disclosure/compliance",
+    "entity_terms": [
+      "Vanguard"
+    ],
+    "first_regulator_action_date": "2022-12-02",
+    "final_order_date": "2024-09-25",
+    "date_evidence": "2022-12-02",
+    "amount_evidence": "$39,960",
+    "amount": "AUD 39,960 (2022 notices); AUD 12.9m (2024 penalty)",
+    "search_names": [
+      "Vanguard"
+    ],
+    "docs": [
+      {
+        "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2022-releases/22-336mr-asic-issues-infringement-notices-against-investment-manager-for-greenwashing",
+        "status": 200,
+        "chars": 2225
+      },
+      {
+        "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-196mr-asic-commences-greenwashing-case-against-vanguard-investments-australia/",
+        "status": 200,
+        "chars": 6146
+      },
+      {
+        "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-213mr-asic-s-vanguard-greenwashing-action-results-in-record-12-9-million-penalty/",
+        "status": 200,
+        "chars": 4173
+      }
+    ],
+    "quote": "ASIC alleges Vanguard made false and misleading statements and engaged in conduct liable to mislead the public in representing that all securities in the Vanguard [\u2026]",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "asic_active_super",
+    "entity": "Active Super",
+    "regulator": "AU ASIC",
+    "urls": [
+      "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-215mr-asic-commences-greenwashing-case-against-active-super/",
+      "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-121mr-court-finds-active-super-made-misleading-esg-claims-in-a-greenwashing-action-brought-by-asic",
+      "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-042mr-active-super-ordered-to-pay-105-million-penalty-in-asic-s-third-greenwashing-court-action"
+    ],
+    "case_type": "marketing_claim",
+    "entity_terms": [
+      "Active Super",
+      "LGSS"
+    ],
+    "first_regulator_action_date": "2023-08-10",
+    "final_order_date": "2025-03-18",
+    "date_evidence": "2023-08-10",
+    "amount_evidence": "$10.5 million",
+    "amount": "AUD 10.5m",
+    "quote_must_contain": "contravened the law in connection with various misleading representations",
+    "search_names": [
+      "Active Super"
+    ],
+    "docs": [
+      {
+        "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-215mr-asic-commences-greenwashing-case-against-active-super/",
+        "status": 200,
+        "chars": 5368
+      },
+      {
+        "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-121mr-court-finds-active-super-made-misleading-esg-claims-in-a-greenwashing-action-brought-by-asic",
+        "status": 200,
+        "chars": 6733
+      },
+      {
+        "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-042mr-active-super-ordered-to-pay-105-million-penalty-in-asic-s-third-greenwashing-court-action",
+        "status": 200,
+        "chars": 5228
+      }
+    ],
+    "quote": "The Federal Court has found LGSS Pty Limited, as trustee of the superannuation fund Active Super (Active Super), contravened the law in connection with various [\u2026]",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "asic_future_super",
+    "entity": "Future Super",
+    "regulator": "AU ASIC",
+    "urls": [
+      "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-110mr-asic-issues-infringement-notice-to-superannuation-fund-promoter-for-greenwashing"
+    ],
+    "case_type": "marketing_claim",
+    "entity_terms": [
+      "Future Super"
+    ],
+    "first_regulator_action_date": "2023-05-02",
+    "final_order_date": "2023-05-02",
+    "date_evidence": "2023-05-02",
+    "amount_evidence": "$13,320",
+    "amount": "AUD 13,320",
+    "search_names": [
+      "Future Super"
+    ],
+    "docs": [
+      {
+        "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-110mr-asic-issues-infringement-notice-to-superannuation-fund-promoter-for-greenwashing",
+        "status": 200,
+        "chars": 2534
+      }
+    ],
+    "quote": "ASIC was concerned that a Facebook post by Future Super may have been false or misleading by overstating the positive environmental impact of the Fund.",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "asic_diversa",
+    "entity": "Diversa",
+    "regulator": "AU ASIC",
+    "urls": [
+      "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2022-releases/22-379mr-asic-issues-infringement-notice-against-superannuation-trustee-for-greenwashing"
+    ],
+    "case_type": "fund_disclosure/compliance",
+    "entity_terms": [
+      "Diversa",
+      "Cruelty Free"
+    ],
+    "first_regulator_action_date": "2022-12-23",
+    "final_order_date": "2022-12-23",
+    "date_evidence": "2022-12-23",
+    "amount_evidence": "$13,320",
+    "amount": "AUD 13,320",
+    "search_names": [
+      "Diversa",
+      "Cruelty Free Super"
+    ],
+    "docs": [
+      {
+        "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2022-releases/22-379mr-asic-issues-infringement-notice-against-superannuation-trustee-for-greenwashing",
+        "status": 200,
+        "chars": 2438
+      }
+    ],
+    "quote": "ASIC has issued an infringement notice to superannuation trustee Diversa Trustees Limited (Diversa) in further action against alleged greenwashing.",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "asic_morningstar",
+    "entity": "Morningstar Australasia",
+    "regulator": "AU ASIC",
+    "urls": [
+      "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-324mr-asic-issues-infringement-notices-to-morningstar-for-statements-regarding-exposure-to-weapon-investments"
+    ],
+    "case_type": "fund_disclosure/compliance",
+    "entity_terms": [
+      "Morningstar"
+    ],
+    "first_regulator_action_date": "2023-11-30",
+    "final_order_date": "2023-11-30",
+    "date_evidence": "2023-11-30",
+    "amount_evidence": "$29,820",
+    "amount": "AUD 29,820",
+    "quote_must_contain": "despite Morningstar\u2019s Environmental, Social and Corporate Governance (ESG) Policy",
+    "search_names": [
+      "Morningstar"
+    ],
+    "docs": [
+      {
+        "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-324mr-asic-issues-infringement-notices-to-morningstar-for-statements-regarding-exposure-to-weapon-investments",
+        "status": 200,
+        "chars": 2465
+      }
+    ],
+    "quote": "Morningstar has paid $29,820 to comply with two infringement notices issued by ASIC in which ASIC alleged its investor funds were exposed to controversial weapons [\u2026]",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "asic_northern_trust",
+    "entity": "Northern Trust Asset Management (Australia)",
+    "regulator": "AU ASIC",
+    "urls": [
+      "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-344mr-asic-issues-infringement-notices-to-northern-trust-asset-management-for-greenwashing"
+    ],
+    "case_type": "fund_disclosure/compliance",
+    "entity_terms": [
+      "Northern Trust"
+    ],
+    "first_regulator_action_date": "2023-12-19",
+    "final_order_date": "2023-12-19",
+    "date_evidence": "2023-12-19",
+    "amount_evidence": "$29,820",
+    "amount": "AUD 29,820",
+    "search_names": [
+      "Northern Trust"
+    ],
+    "docs": [
+      {
+        "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2023-releases/23-344mr-asic-issues-infringement-notices-to-northern-trust-asset-management-for-greenwashing",
+        "status": 200,
+        "chars": 2867
+      }
+    ],
+    "quote": "Northern Trust has paid $29,820 to comply with two infringement notices issued by ASIC regarding concerns about alleged false and misleading statements about the application [\u2026]",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "asic_melbourne_securities",
+    "entity": "Melbourne Securities",
+    "regulator": "AU ASIC",
+    "urls": [
+      "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-029mr-asic-issues-infringement-notice-to-melbourne-securities-for-greenwashing"
+    ],
+    "case_type": "fund_disclosure/compliance",
+    "entity_terms": [
+      "Melbourne Securities",
+      "Bloom"
+    ],
+    "first_regulator_action_date": "2024-02-28",
+    "final_order_date": "2024-02-28",
+    "date_evidence": "2024-02-28",
+    "amount_evidence": "$13,320",
+    "amount": "AUD 13,320",
+    "search_names": [
+      "Melbourne Securities",
+      "Bloom Climate Impact Fund"
+    ],
+    "docs": [
+      {
+        "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-029mr-asic-issues-infringement-notice-to-melbourne-securities-for-greenwashing",
+        "status": 200,
+        "chars": 2778
+      }
+    ],
+    "quote": "Melbourne Securities Corporation Limited (Melbourne Securities) has paid $13,320 to comply with an infringement notice issued by ASIC in which ASIC alleged it made misleading [\u2026]",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "asic_hesta",
+    "entity": "HESTA",
+    "regulator": "AU ASIC",
+    "urls": [
+      "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-266mr-hesta-pays-asic-infringement-notices-alleging-misleading-statements-about-carbon-emissions/"
+    ],
+    "case_type": "marketing_claim",
+    "entity_terms": [
+      "HESTA"
+    ],
+    "first_regulator_action_date": "2025-11-05",
+    "final_order_date": "2025-11-05",
+    "date_evidence": "2025-11-05",
+    "amount_evidence": "$37,560",
+    "amount": "AUD 37,560",
+    "search_names": [
+      "HESTA"
+    ],
+    "docs": [
+      {
+        "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-266mr-hesta-pays-asic-infringement-notices-alleging-misleading-statements-about-carbon-emissions/",
+        "status": 200,
+        "chars": 2823
+      }
+    ],
+    "quote": "ASIC alleged HESTA made misleading statements in paid advertisements about its commitment to removing carbon emissions investment.",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "asic_prime_super",
+    "entity": "Prime Super",
+    "regulator": "AU ASIC",
+    "urls": [
+      "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-267mr-prime-super-pays-asic-infringement-notice-alleging-misleading-statements-about-tobacco-investments"
+    ],
+    "case_type": "marketing_claim",
+    "entity_terms": [
+      "Prime Super"
+    ],
+    "first_regulator_action_date": "2025-11-05",
+    "final_order_date": "2025-11-05",
+    "date_evidence": "2025-11-05",
+    "amount_evidence": "$18,780",
+    "amount": "AUD 18,780",
+    "quote_must_contain": "publicly stated in its 2023 annual report that manufacturers of tobacco products",
+    "search_names": [
+      "Prime Super"
+    ],
+    "docs": [
+      {
+        "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-267mr-prime-super-pays-asic-infringement-notice-alleging-misleading-statements-about-tobacco-investments",
+        "status": 200,
+        "chars": 2241
+      }
+    ],
+    "quote": "Between 16 October 2023 and 11 June 2025, Prime Super publicly stated in its 2023 annual report that manufacturers of tobacco products were \u2018excluded entirely\u2019 [\u2026]",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "asic_fiducian",
+    "entity": "Fiducian",
+    "regulator": "AU ASIC",
+    "urls": [
+      "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-266mr-hesta-pays-asic-infringement-notices-alleging-misleading-statements-about-carbon-emissions/"
+    ],
+    "case_type": "fund_disclosure/compliance",
+    "entity_terms": [
+      "Fiducian"
+    ],
+    "first_regulator_action_date": "2025-11-05",
+    "final_order_date": "2025-11-05",
+    "date_evidence": "2025-11-05",
+    "amount": "proceedings commenced (amount not in verified document)",
+    "note": "Proceedings (25-225MR) referenced in ASIC 25-266MR; the 25-225MR page itself could not be retrieved",
+    "search_names": [
+      "Fiducian"
+    ],
+    "docs": [
+      {
+        "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-266mr-hesta-pays-asic-infringement-notices-alleging-misleading-statements-about-carbon-emissions/",
+        "status": 200,
+        "chars": 2823
+      }
+    ],
+    "quote": "ASIC also recently commenced a greenwashing-related civil penalty proceeding in the Supreme Court of NSW against Fiducian Investment Management Services Limited (25-225MR).",
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": true,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  },
+  {
+    "id": "asic_26_212",
+    "entity": "TBD (26-212MR)",
+    "regulator": "AU ASIC",
+    "urls": [
+      "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-212mr-three-super-funds-issued-infringement-notices-for-misleading-investment-disclosures"
+    ],
+    "case_type": "fund_disclosure/compliance",
+    "entity_terms": [
+      "ART",
+      "Telstra Super",
+      "AMIST"
+    ],
+    "first_regulator_action_date": "2026-09-08",
+    "final_order_date": "2026-09-08",
+    "date_evidence": "2026-09-08",
+    "amount": "AUD 118,800 (not ESG-related; see exclusion)",
+    "exclude_reason": "Regulator text contains no ESG/sustainability misstatement (investment-option performance/disclosure); not an ESG case",
+    "search_names": [
+      "Telstra Super"
+    ],
+    "docs": [
+      {
+        "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-212mr-three-super-funds-issued-infringement-notices-for-misleading-investment-disclosures",
+        "status": 200,
+        "chars": 4663
+      }
+    ],
+    "quote": null,
+    "date_evidence_found": true,
+    "amount_evidence_found": true,
+    "verified": false,
+    "checked_at": "2026-10-19T20:31:44+00:00"
+  }
+]

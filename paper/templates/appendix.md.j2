@@ -1,0 +1,11 @@
+{% set a2 = R.a2 %}{% set D = R.design %}
+## Appendix A. Fixed texts used by the models
+
+- Claim-gate NLI hypothesis (premise = sentence): "{{ R.a1.hypothesis }}"
+- NLI direction in ΔT: premise = evidence item, hypothesis = owned claim.
+- Pilot zero-shot "trust index" (re-implemented baseline): candidate labels "ethics integrity reliability" and "scandal fraud controversy risk", hypothesis template "This example is {label}.", score = P(first label) − P(second label), normalised over the two labels.
+- Vocabulary topics (confound diagnostic): adversarial — greenwash\*, fossil, coal, oil, gas, scandal\*, controvers\*, criticis\*/criticiz\*, fine(s/d), penalt\*, lawsuit, probe, investigat\*, accus\*, protest\*, deforest\*; neutral sustainability — sustainab\*, climate, ESG, green, emission\*, net zero, renewable\*, carbon, environment\*; off-topic — result(s), earnings, profit\*, revenue\*, share(s), dividend\*, interest rate(s), app, digital, customer(s).
+
+## Appendix B. Leakage rules and data collection
+
+Evidence items are removed if they are dated after τ, if their text names the institution together with a regulator of its jurisdiction (US: SEC, Securities and Exchange Commission, Wells notice; Australia: ASIC, Federal Court; UK: ASA, Advertising Standards; Netherlands: Reclame Code, RCC, AFM, ACM; Germany: BaFin, prosecutor), or if they contain a case-specific subject term (for example the name of the fund, product or complainant concerned) or a generic enforcement-reporting phrase ("greenwashing probe", "fined for greenwashing", "accused of greenwashing" and similar). The complete rule list, the matched panel of institutions, every retrieval request with its status, the regulator documents and the event-date sources are provided in the supplementary material and the repository.

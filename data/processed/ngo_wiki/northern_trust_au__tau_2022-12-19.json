@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Northern_Trust",
+  "capture": "20220620212920",
+  "revision_id": 1090986738,
+  "revision_timestamp": "2022-06-01T14:55:57Z",
+  "n": 61,
+  "chars": 7869,
+  "words": 1198
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,39 @@
+## 3. Problem formulation and the Trust Erosion Delta
+
+### 3.1 Setting and notation
+
+Let $i$ index financial institutions and let $\tau$ be an audit date (the cutoff). The institution's owned content dated before $\tau$ — its sustainability, responsibility and climate web pages — is a set of sentences $O_i(\tau)$. Third-party evidence is a set of dated text items $X_i(\tau)$ (encyclopaedia sentences, NGO statements or news headlines) with publication dates in $[\tau - W, \tau]$, where $W$ is a look-back window ($W = 24$ months). An item is admissible only if it passes a leakage filter $\Lambda$ that removes items dated after $\tau$ and items reporting the enforcement matter itself (Section 4(ii) and Appendix B).
+
+A claim gate $g: s \mapsto [0,1]$ estimates whether sentence $s$ is a sustainability claim. The claim set is
+
+$$C_i(\tau) = \operatorname{top}_M \{ s \in O_i(\tau) : g(s) \geq \theta \}, \qquad (1)$$
+
+the $M$ sentences with the highest gate scores above the threshold $\theta$ chosen on validation data. For a claim $c$ and an evidence item $x$, a sentence encoder $\phi$ gives the relevance $r(c,x) = \cos(\phi(c), \phi(x))$, and $E_k(c) \subseteq \Lambda(X_i(\tau))$ denotes the $k$ most relevant admissible items. An NLI cross-encoder with premise $x$ and hypothesis $c$ returns
+
+$$\big(e(x,c),\, n(x,c),\, \kappa(x,c)\big) = P(\text{entailment}, \text{neutral}, \text{contradiction} \mid x, c). \qquad (2)$$
+
+### 3.2 Claim-level divergence and the entity-level Trust Erosion Delta
+
+The claim-level divergence is the strongest net contradiction among the claim's most relevant evidence items,
+
+$$D(c) = \max_{x \in E_k(c)} \big[\kappa(x,c) - e(x,c)\big] \in [-1, 1], \qquad (3)$$
+
+and the Trust Erosion Delta of institution $i$ at $\tau$ is the mean divergence over its claims,
+
+$$\Delta T(i,\tau) = \frac{1}{|C_i(\tau)|} \sum_{c \in C_i(\tau)} D(c). \qquad (4)$$
+
+{% set D = R.design %}The functional form of $D$ was not fixed in advance: {{ D.n_candidates|n }} candidates (mean, maximum, relevance-weighted and relevance-softmax aggregation of contradiction, entailment and their margin, and a logistic stacking of all aggregates) were compared by cross-validation on development data only (Section 5.2), and the rule "highest mean cross-validated AUROC; ties within {{ D.tie_tolerance|f }} resolved towards the simpler form" selected the maximum margin (Eq. 3). Two caveats apply. First, the implemented tie-break compared only the stacking variant with the unsupervised forms; it did not prefer the simpler max(contradiction) (cross-validated AUROC within the tolerance; all candidates in the supplementary material), which is exactly the zero-shot baseline, so under a strict reading of the rule that form would have been selected. Second, the selected form has no learned component. The claim-level scorer of ΔT is therefore, in effect, zero-shot NLI with an entailment correction, and the framework — not the scoring function — is the object of evaluation. A calibrated probability $\pi(c) = P(\text{claim contradicted} \mid E_k(c))$ is obtained by a logistic layer fitted on labelled claim–evidence data and is reported alongside $D(c)$ in evidence cards; it does not change the ranking used for $\Delta T$. In the main experiments the margin is placed on a probability scale by two-parameter Platt scaling (slope and intercept) fitted on development data, which is monotone in $D$; the evidence cards in Part B report the probability of the logistic stacking variant, which uses all aggregate features and is therefore not monotone in $D$.
+
+We keep the terms of the earlier conceptual work but give them operational meanings. An institution is **semantically fragile** at $\tau$ when a large share of its claims meet contradicting third-party evidence (high $\Delta T$), and **semantically robust** when its claims are entailed by, or merely unaddressed by, the evidence (low or negative $\Delta T$). The **Algorithmic Transparency Paradox** — that sustainability claims become liabilities once retrieval systems place them next to contradicting evidence — is used only as motivation; this study does not test how generative search engines or users respond to such contradictions.
+
+### 3.3 The previous formulation (ΔT-v1)
+
+The earlier version of this line of work defined the delta as a sentiment gap,
+
+$$\Delta T_{v1}(i) = \frac{1}{|O_i|}\sum_{s \in O_i} \rho(s) - \frac{1}{|X_i|}\sum_{x \in X_i} \rho(x), \qquad \rho(\cdot) = P(\text{positive}) - P(\text{negative}). \qquad (5)$$
+
+with FinBERT sentiment $\rho$, or alternatively as the cosine distance between mean embeddings of owned and retrieved text (the "previous definition" in the result tables). Both compare tone or topic, not propositions: a positive claim and a neutral, unrelated headline produce a large gap, and a claim that is contradicted in neutral language produces none. ΔT-v1 (and the zero-shot "trust index" gap used in the pilot notebook) is therefore treated as a baseline.
+
+### 3.4 Assumptions and complexity
+
+The construction assumes that (i) gated sentences are checkable propositions; (ii) evidence dates are reliable to within days; (iii) an NLI model trained on general-domain and encyclopaedic data transfers to claims about financial institutions; and (iv) absence of contradicting evidence is not evidence of truth — $\Delta T$ measures detected contradiction, not compliance. $\Delta T$ is a text-based risk indicator for review, not a finding of misconduct. For $|C|$ claims and $|X|$ evidence items, relevance scoring costs $O(|C|\,|X|\,d)$ for embedding dimension $d$ after $O(|C| + |X|)$ encoder passes, and NLI costs $O(|C|\,k)$ cross-encoder passes, which dominate run time (Section 7.7). The procedure is linear in the number of claims and embarrassingly parallel across institutions.

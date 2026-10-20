@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Australian_Ethical_Investment",
+  "capture": "20210818143059",
+  "revision_id": 1034850362,
+  "revision_timestamp": "2021-07-22T05:39:31Z",
+  "n": 20,
+  "chars": 2770,
+  "words": 421
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

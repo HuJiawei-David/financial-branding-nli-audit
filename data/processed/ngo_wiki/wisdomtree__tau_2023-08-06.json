@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "WisdomTree_Investments",
+  "capture": "20230329001940",
+  "revision_id": 1135654470,
+  "revision_timestamp": "2023-01-26T00:34:42Z",
+  "n": 41,
+  "chars": 6639,
+  "words": 1015
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

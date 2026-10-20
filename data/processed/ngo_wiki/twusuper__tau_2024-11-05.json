@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "TWUSUPER",
+  "capture": "20230908112519",
+  "revision_id": 1161896077,
+  "revision_timestamp": "2023-06-25T18:06:43Z",
+  "n": 14,
+  "chars": 1243,
+  "words": 195
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

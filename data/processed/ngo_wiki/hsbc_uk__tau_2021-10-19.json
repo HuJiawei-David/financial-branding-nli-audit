@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "HSBC",
+  "capture": "20211013230536",
+  "revision_id": 1049024522,
+  "revision_timestamp": "2021-10-09T11:32:30Z",
+  "n": 285,
+  "chars": 48403,
+  "words": 7672
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "banktrack": {
+    "pages": 1,
+    "items": 11
+   },
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

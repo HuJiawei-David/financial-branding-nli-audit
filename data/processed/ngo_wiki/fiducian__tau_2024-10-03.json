@@ -1,0 +1,19 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "n": 0
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,5 @@
+seeds: [0, 1, 2, 3, 4]
+holdout_seed: 20261019     # fixed seed for the Climate-FEVER held-out test split
+n_folds: 5
+n_bootstrap: 2000
+n_permutations: 5000

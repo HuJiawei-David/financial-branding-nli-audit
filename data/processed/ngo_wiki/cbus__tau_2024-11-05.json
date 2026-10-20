@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Cbus",
+  "capture": "20221226183211",
+  "revision_id": 1110049703,
+  "revision_timestamp": "2022-09-13T08:35:43Z",
+  "n": 42,
+  "chars": 4644,
+  "words": 754
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

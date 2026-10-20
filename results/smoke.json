@@ -1,0 +1,283 @@
+{
+  "run_at": "2026-10-19T20:23:29+00:00",
+  "checks": {
+    "dataset:environmental_claims": {
+      "ok": true,
+      "info": {
+        "train": [
+          2117,
+          532
+        ],
+        "validation": [
+          265,
+          66
+        ],
+        "test": [
+          265,
+          67
+        ]
+      },
+      "seconds": 3.2
+    },
+    "dataset:climate_fever": {
+      "ok": true,
+      "info": {
+        "claims": 1535,
+        "pairs": 7675,
+        "labels": {
+          "SUPPORTS": 654,
+          "NOT_ENOUGH_INFO": 474,
+          "REFUTES": 253,
+          "DISPUTED": 154
+        }
+      },
+      "seconds": 0.7
+    },
+    "dataset:financial_phrasebank": {
+      "ok": true,
+      "info": {
+        "n": 2264,
+        "labels": {
+          "neutral": 1391,
+          "positive": 570,
+          "negative": 303
+        }
+      },
+      "seconds": 0.6
+    },
+    "model:nli:base": {
+      "ok": true,
+      "info": {
+        "ent_neu_con": [
+          0.0,
+          0.001,
+          0.999
+        ]
+      },
+      "seconds": 0.7
+    },
+    "model:nli:xsmall": {
+      "ok": true,
+      "info": {
+        "ent_neu_con": [
+          0.0,
+          0.001,
+          0.999
+        ]
+      },
+      "seconds": 0.0
+    },
+    "model:nli:large": {
+      "ok": true,
+      "info": {
+        "ent_neu_con": [
+          0.0,
+          0.001,
+          0.999
+        ]
+      },
+      "seconds": 0.0
+    },
+    "model:nli:bart": {
+      "ok": true,
+      "info": {
+        "ent_neu_con": [
+          0.0,
+          0.001,
+          0.999
+        ]
+      },
+      "seconds": 0.1
+    },
+    "model:embed:bge": {
+      "ok": true,
+      "info": {
+        "dim": 384,
+        "cos": 0.6840575933456421
+      },
+      "seconds": 0.0
+    },
+    "model:embed:minilm": {
+      "ok": true,
+      "info": {
+        "dim": 384,
+        "cos": 0.5585901737213135
+      },
+      "seconds": 0.0
+    },
+    "model:sentiment:finbert_tone": {
+      "ok": true,
+      "info": {
+        "labels": [
+          "neutral",
+          "positive",
+          "negative"
+        ],
+        "row0": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "seconds": 7.2
+    },
+    "model:sentiment:finbert_prosus": {
+      "ok": true,
+      "info": {
+        "labels": [
+          "positive",
+          "negative",
+          "neutral"
+        ],
+        "row0": [
+          0.351,
+          0.008,
+          0.642
+        ]
+      },
+      "seconds": 0.0
+    },
+    "model:esg:finbert_esg": {
+      "ok": true,
+      "info": {
+        "labels": [
+          "none",
+          "environmental",
+          "social",
+          "governance"
+        ],
+        "row0": [
+          0.832,
+          0.15,
+          0.015,
+          0.003
+        ]
+      },
+      "seconds": 0.0
+    },
+    "model:claims:climatebert_claims": {
+      "ok": true,
+      "info": {
+        "labels": [
+          "no",
+          "yes"
+        ],
+        "row0": [
+          0.979,
+          0.021
+        ]
+      },
+      "seconds": 0.0
+    },
+    "lexicon:vader": {
+      "ok": true,
+      "info": {
+        "compound": [
+          -0.2263
+        ]
+      },
+      "seconds": 0.0
+    },
+    "lexicon:loughran_mcdonald": {
+      "ok": true,
+      "info": {
+        "source": [
+          "Loughran-McDonald_MasterDictionary_1993-2025.csv"
+        ],
+        "n_neg": 2345,
+        "n_pos": 347,
+        "feat": {
+          "negative": 0.286,
+          "positive": 0.429,
+          "uncertainty": 0.0,
+          "litigious": 0.143,
+          "strong_modal": 0.0,
+          "weak_modal": 0.0,
+          "constraining": 0.0,
+          "lm_polarity": 0.143
+        }
+      },
+      "seconds": 0.1
+    },
+    "web:gdelt_doc_api": {
+      "ok": true,
+      "info": {
+        "status": 200,
+        "n_articles": 10,
+        "head": "{\"articles\": [ { \"url\": \"http://www.finsmes.com/2018/10/ethic-raises-6-8m-in-venture-capital-funding.html\", \"url_mobile\""
+      },
+      "seconds": 0.0
+    },
+    "web:google_news_rss": {
+      "ok": false,
+      "error": "RuntimeError('HTTP status -1 (-1 = disallowed by robots.txt; -2 = network error)')",
+      "seconds": 0.6
+    },
+    "web:wayback_cdx": {
+      "ok": true,
+      "info": {
+        "status": 200,
+        "head": "[]\n"
+      },
+      "seconds": 0.0
+    },
+    "web:wikipedia_api": {
+      "ok": false,
+      "error": "RuntimeError('HTTP status -1 (-1 = disallowed by robots.txt; -2 = network error)')",
+      "seconds": 0.8
+    },
+    "web:sec_press_release": {
+      "ok": true,
+      "info": {
+        "status": 200,
+        "len": 66700
+      },
+      "seconds": 0.0
+    },
+    "web:asic_media_release": {
+      "ok": true,
+      "info": {
+        "status": 200,
+        "len": 13929
+      },
+      "seconds": 0.0
+    },
+    "web:crossref": {
+      "ok": true,
+      "info": {
+        "status": 200,
+        "len": 1725
+      },
+      "seconds": 0.0
+    },
+    "web:arxiv_export_api": {
+      "ok": false,
+      "error": "RuntimeError('HTTP status -1 (-1 = disallowed by robots.txt; -2 = network error)')",
+      "seconds": 1.2
+    },
+    "web:datacite_api (arXiv DOIs)": {
+      "ok": true,
+      "info": {
+        "status": 200,
+        "len": 7432
+      },
+      "seconds": 0.0
+    },
+    "web:wikipedia_article_html": {
+      "ok": true,
+      "info": {
+        "status": 200,
+        "len": 203403
+      },
+      "seconds": 0.0
+    },
+    "web:openalex": {
+      "ok": true,
+      "info": {
+        "status": 200,
+        "len": 11174
+      },
+      "seconds": 0.0
+    }
+  }
+}

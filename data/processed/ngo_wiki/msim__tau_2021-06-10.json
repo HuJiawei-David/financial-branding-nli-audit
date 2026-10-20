@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Morgan_Stanley",
+  "capture": "20210605015757",
+  "revision_id": 1024178493,
+  "revision_timestamp": "2021-05-20T15:40:14Z",
+  "n": 428,
+  "chars": 50925,
+  "words": 7892
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

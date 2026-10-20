@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Mercer_(consulting_firm)",
+  "capture": "20220213143213",
+  "revision_id": 1070136967,
+  "revision_timestamp": "2022-02-05T21:59:19Z",
+  "n": 49,
+  "chars": 6871,
+  "words": 952
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

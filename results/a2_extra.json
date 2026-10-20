@@ -1,0 +1,438 @@
+{
+  "ablations_selected_form": {
+    "selected: max(con\u2212ent), DeBERTa-v3-base, k=5": {
+      "cv": {
+        "auroc": [
+          0.7524850507840839,
+          0.02241879273943699
+        ],
+        "auprc": [
+          0.5306828398939526,
+          0.042188753640018756
+        ]
+      },
+      "test_auroc": 0.7397574565716158,
+      "test_auprc": 0.5373061553491707
+    },
+    "NLI DeBERTa-v3-xsmall (71M)": {
+      "cv": {
+        "auroc": [
+          0.6975400157188831,
+          0.027859304054392613
+        ],
+        "auprc": [
+          0.48070099482225737,
+          0.04152731811202239
+        ]
+      },
+      "test_auroc": 0.7140281874795149,
+      "test_auprc": 0.5364163120566787
+    },
+    "NLI DeBERTa-v3-large (435M)": {
+      "cv": {
+        "auroc": [
+          0.7464248772252917,
+          0.027888985091767494
+        ],
+        "auprc": [
+          0.5642898621094337,
+          0.03596499733298877
+        ]
+      },
+      "test_auroc": 0.7875013656724571,
+      "test_auprc": 0.6290815237482912
+    },
+    "NLI BART-large-MNLI (407M)": {
+      "cv": {
+        "auroc": [
+          0.7173800574808863,
+          0.03195108993219255
+        ],
+        "auprc": [
+          0.49387390717735286,
+          0.04888790540034512
+        ]
+      },
+      "test_auroc": 0.7262099857970064,
+      "test_auprc": 0.4807839127715595
+    },
+    "k = 1 most relevant evidence passages": {
+      "cv": {
+        "auroc": [
+          0.6576518616180218,
+          0.03507933607430693
+        ],
+        "auprc": [
+          0.4821170358458279,
+          0.051087129419617364
+        ]
+      },
+      "test_auroc": 0.665628755599257,
+      "test_auprc": 0.4505681115712906
+    },
+    "k = 2 most relevant evidence passages": {
+      "cv": {
+        "auroc": [
+          0.7224916731774467,
+          0.026986583802013155
+        ],
+        "auprc": [
+          0.5234517822665989,
+          0.04822103747540421
+        ]
+      },
+      "test_auroc": 0.7235332677810553,
+      "test_auprc": 0.5001734486251072
+    },
+    "k = 3 most relevant evidence passages": {
+      "cv": {
+        "auroc": [
+          0.7260009789422773,
+          0.02816768146175223
+        ],
+        "auprc": [
+          0.521550535019997,
+          0.05273654630732773
+        ]
+      },
+      "test_auroc": 0.7188353545285698,
+      "test_auprc": 0.5044327933838973
+    },
+    "k = 4 most relevant evidence passages": {
+      "cv": {
+        "auroc": [
+          0.7493182399501461,
+          0.022160837683316392
+        ],
+        "auprc": [
+          0.5344497331058199,
+          0.04223284557010308
+        ]
+      },
+      "test_auroc": 0.7345132743362832,
+      "test_auprc": 0.5367530578659223
+    },
+    "score: contradiction only, max(con)": {
+      "cv": {
+        "auroc": [
+          0.75022601010101,
+          0.023138069931315827
+        ],
+        "auprc": [
+          0.5353025081168863,
+          0.042849529018817285
+        ]
+      },
+      "test_auroc": 0.7304708838632142,
+      "test_auprc": 0.5387252704256714
+    },
+    "score: entailment only, \u2212max(ent)": {
+      "cv": {
+        "auroc": [
+          0.573289483230091,
+          0.027982922256660596
+        ],
+        "auprc": [
+          0.3552831750586874,
+          0.03389113128767996
+        ]
+      },
+      "test_auroc": 0.5855457227138643,
+      "test_auprc": 0.3602424336623573
+    },
+    "aggregation: mean(con\u2212ent)": {
+      "cv": {
+        "auroc": [
+          0.7332095564298604,
+          0.029343249423105382
+        ],
+        "auprc": [
+          0.5415002560145483,
+          0.04571150340348387
+        ]
+      },
+      "test_auroc": 0.7100404239047307,
+      "test_auprc": 0.49909451390977466
+    },
+    "relevance-weighted mean(con\u2212ent)": {
+      "cv": {
+        "auroc": [
+          0.7331311573376489,
+          0.02922892140877553
+        ],
+        "auprc": [
+          0.5437613239556011,
+          0.04487998247941318
+        ]
+      },
+      "test_auroc": 0.708073855566481,
+      "test_auprc": 0.4970209357990074
+    }
+  },
+  "distractors_selected_form_ci": {
+    "0": {
+      "selected max(con\u2212ent), top-5 by relevance": [
+        0.67687643395608,
+        0.801819075712881
+      ],
+      "selected max(con\u2212ent), all passages": [
+        0.67687643395608,
+        0.801819075712881
+      ],
+      "max-contradiction baseline": [
+        0.6622377908882334,
+        0.793732929094286
+      ],
+      "max-contradiction baseline, top-5 by relevance": [
+        0.6622377908882334,
+        0.793732929094286
+      ]
+    },
+    "1": {
+      "selected max(con\u2212ent), top-5 by relevance": [
+        0.678731017152846,
+        0.7984868349175134
+      ],
+      "selected max(con\u2212ent), all passages": [
+        0.6670367639025456,
+        0.7926963836993336
+      ],
+      "max-contradiction baseline": [
+        0.6563135037692561,
+        0.7867966786845842
+      ],
+      "max-contradiction baseline, top-5 by relevance": [
+        0.6598901999344476,
+        0.7882729706107288
+      ]
+    },
+    "3": {
+      "selected max(con\u2212ent), top-5 by relevance": [
+        0.6779102480061181,
+        0.8001993881787391
+      ],
+      "selected max(con\u2212ent), all passages": [
+        0.6544671146072325,
+        0.7853736479842675
+      ],
+      "max-contradiction baseline": [
+        0.6445755490003278,
+        0.7805651152627554
+      ],
+      "max-contradiction baseline, top-5 by relevance": [
+        0.6607655959794603,
+        0.7896878072763029
+      ]
+    },
+    "5": {
+      "selected max(con\u2212ent), top-5 by relevance": [
+        0.6754561346006773,
+        0.798645252922539
+      ],
+      "selected max(con\u2212ent), all passages": [
+        0.6360715066098546,
+        0.778384136348738
+      ],
+      "max-contradiction baseline": [
+        0.6330601988419097,
+        0.7732546705998034
+      ],
+      "max-contradiction baseline, top-5 by relevance": [
+        0.6587949306238392,
+        0.7871777013001202
+      ]
+    }
+  },
+  "distractors_selected_form": {
+    "0": {
+      "selected max(con\u2212ent), top-5 by relevance": 0.7397574565716158,
+      "selected max(con\u2212ent), all passages": 0.7397574565716158,
+      "max-contradiction baseline": 0.7304708838632142,
+      "max-contradiction baseline, top-5 by relevance": 0.7304708838632142
+    },
+    "1": {
+      "selected max(con\u2212ent), top-5 by relevance": 0.7392111875887688,
+      "selected max(con\u2212ent), all passages": 0.7303070031683602,
+      "max-contradiction baseline": 0.7224953567136458,
+      "max-contradiction baseline, top-5 by relevance": 0.72648312028843
+    },
+    "3": {
+      "selected max(con\u2212ent), top-5 by relevance": 0.7388834261990604,
+      "selected max(con\u2212ent), all passages": 0.7210204304599585,
+      "max-contradiction baseline": 0.7137550529880914,
+      "max-contradiction baseline, top-5 by relevance": 0.7262646126952911
+    },
+    "5": {
+      "selected max(con\u2212ent), top-5 by relevance": 0.7366437233693871,
+      "selected max(con\u2212ent), all passages": 0.7102589314978695,
+      "max-contradiction baseline": 0.7037037037037037,
+      "max-contradiction baseline, top-5 by relevance": 0.7244619250518955
+    }
+  },
+  "calibration_selected_form": {
+    "platt": {
+      "ece": 0.08105063852258836,
+      "brier": 0.177815314315315,
+      "auroc": 0.7397574565716158,
+      "ece_ci": [
+        0.05639016697714692,
+        0.12376414348554736
+      ],
+      "brier_reference_prevalence": 0.19423283005655234,
+      "brier_skill": 0.08452492679253687,
+      "slope_intercept": [
+        1.8667361154808628,
+        -1.970150400472093
+      ],
+      "max_prob": 0.4739279991174822
+    },
+    "uncalibrated_rescaled": {
+      "ece": 0.44670833232859863,
+      "brier": 0.3842437469997714
+    },
+    "reliability_platt": [
+      {
+        "bin": 0,
+        "mean_pred": 0.051878244601808156,
+        "frac_pos": 0.0,
+        "n": 1
+      },
+      {
+        "bin": 1,
+        "mean_pred": 0.13212244901661402,
+        "frac_pos": 0.15625,
+        "n": 160
+      },
+      {
+        "bin": 2,
+        "mean_pred": 0.24150936116167568,
+        "frac_pos": 0.3333333333333333,
+        "n": 27
+      },
+      {
+        "bin": 3,
+        "mean_pred": 0.3456580803202911,
+        "frac_pos": 0.14285714285714285,
+        "n": 21
+      },
+      {
+        "bin": 4,
+        "mean_pred": 0.4652397052170332,
+        "frac_pos": 0.4489795918367347,
+        "n": 98
+      }
+    ],
+    "reliability_raw": [
+      {
+        "bin": 2,
+        "mean_pred": 0.24944690987467766,
+        "frac_pos": 0.0,
+        "n": 1
+      },
+      {
+        "bin": 4,
+        "mean_pred": 0.4972978763603764,
+        "frac_pos": 0.0,
+        "n": 33
+      },
+      {
+        "bin": 5,
+        "mean_pred": 0.5158143002381219,
+        "frac_pos": 0.17699115044247787,
+        "n": 113
+      },
+      {
+        "bin": 6,
+        "mean_pred": 0.6477293959818781,
+        "frac_pos": 0.32,
+        "n": 25
+      },
+      {
+        "bin": 7,
+        "mean_pred": 0.7479804820250138,
+        "frac_pos": 0.375,
+        "n": 16
+      },
+      {
+        "bin": 8,
+        "mean_pred": 0.8432562993051868,
+        "frac_pos": 0.11764705882352941,
+        "n": 17
+      },
+      {
+        "bin": 9,
+        "mean_pred": 0.987214564392839,
+        "frac_pos": 0.4411764705882353,
+        "n": 102
+      }
+    ]
+  },
+  "error_analysis_dev": {
+    "threshold": 0.82901614762377,
+    "n_fp_total": 225,
+    "n_fn_total": 121,
+    "fp_categories": {
+      "gold NEI: passage contradicts a sub-claim or a related statement": 25,
+      "negation or hedging in the claim": 5,
+      "supported claim contradicted by an off-context passage": 5,
+      "quantitative claim: scope or unit mismatch": 5
+    },
+    "fn_categories": {
+      "disputed claim: evidence mixed, entailment offsets contradiction": 23,
+      "no retrieved passage directly addresses the claim (all neutral)": 16,
+      "implicit or multi-hop refutation": 1
+    },
+    "fp_examples": [
+      {
+        "claim": "\u201cThe oceans will never become acid because there is such a huge buffering capacity in the oceans.",
+        "gold": "NOT_ENOUGH_INFO",
+        "score": 0.9995974190205743,
+        "category": "gold NEI: passage contradicts a sub-claim or a related statement"
+      },
+      {
+        "claim": "They (Clinton and Obama) have never to my knowledge been involved in legislation nor hearings nor engagement on this issue (climate change).",
+        "gold": "NOT_ENOUGH_INFO",
+        "score": 0.9995376399801899,
+        "category": "gold NEI: passage contradicts a sub-claim or a related statement"
+      },
+      {
+        "claim": "No climate model has predicted a cooling of the Earth \u2013 quite the  contrary.",
+        "gold": "NOT_ENOUGH_INFO",
+        "score": 0.9995346834621159,
+        "category": "gold NEI: passage contradicts a sub-claim or a related statement"
+      },
+      {
+        "claim": "U.S. Sen. Ron Johnson \"led the fight to let polluters release unlimited amounts of carbon pollution and took nearly $225,000 from polluters.\"",
+        "gold": "NOT_ENOUGH_INFO",
+        "score": 0.9994437011191621,
+        "category": "gold NEI: passage contradicts a sub-claim or a related statement"
+      }
+    ],
+    "fn_examples": [
+      {
+        "claim": "So that means that probably about half, maybe half of that nine-tenths of the degree [of total warming] might be caused by greenhouse gases",
+        "gold": "DISPUTED",
+        "score": -0.44104308634996414,
+        "category": "disputed claim: evidence mixed, entailment offsets contradiction"
+      },
+      {
+        "claim": "'To suddenly label CO2 as a \"pollutant\" is a disservice to a gas that has played an enormous role in the development and sustainability of all life on this wonderful Earth.",
+        "gold": "REFUTES",
+        "score": -0.00845509022474289,
+        "category": "no retrieved passage directly addresses the claim (all neutral)"
+      },
+      {
+        "claim": "Some global warming 'skeptics' argue that the Earth's climate sensitivity is so low that a doubling of atmospheric CO2 will result in a surface temperature change on the order of 1\u00b0C or less, and that",
+        "gold": "REFUTES",
+        "score": -0.006957187782973051,
+        "category": "no retrieved passage directly addresses the claim (all neutral)"
+      },
+      {
+        "claim": "Renew\u00adables such as wind turbines are environmentally disastrous because they pollute a huge land area, slice and dice birds and bats, kill insects that are bird food, create health problems for human",
+        "gold": "REFUTES",
+        "score": -0.006529162637889385,
+        "category": "no retrieved passage directly addresses the claim (all neutral)"
+      }
+    ]
+  }
+}

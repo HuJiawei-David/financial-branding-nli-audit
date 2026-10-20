@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "The_Vanguard_Group",
+  "capture": "20211201204239",
+  "revision_id": 1054904911,
+  "revision_timestamp": "2021-11-12T18:07:18Z",
+  "n": 58,
+  "chars": 7849,
+  "words": 1277
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

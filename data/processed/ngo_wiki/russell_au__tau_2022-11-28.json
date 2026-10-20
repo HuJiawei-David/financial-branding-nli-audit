@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Russell_Investments",
+  "capture": "20220515151218",
+  "revision_id": 1036385942,
+  "revision_timestamp": "2021-07-31T06:37:40Z",
+  "n": 26,
+  "chars": 2697,
+  "words": 401
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "State_Street_Global_Advisors",
+  "capture": "20210511203701",
+  "revision_id": 1015843021,
+  "revision_timestamp": "2021-04-03T21:56:36Z",
+  "n": 90,
+  "chars": 9834,
+  "words": 1497
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

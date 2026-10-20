@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Revolut",
+  "capture": "20260925004854",
+  "revision_id": 1376306017,
+  "revision_timestamp": "2026-09-23T09:51:40Z",
+  "n": 107,
+  "chars": 14122,
+  "words": 2174
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "banktrack": {
+    "pages": 0,
+    "items": 0
+   },
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

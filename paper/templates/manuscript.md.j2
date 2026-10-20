@@ -1,0 +1,58 @@
+{% set D = R.design %}{% set a2 = R.a2 %}{% set P = R.partb %}{% set x = R.a2_extra %}{% set prop = a2.methods['ΔT-new (proposed)'] %}{% set v1 = a2.methods['ΔT-v1 (FinBERT-tone sentiment gap)'] %}{% set sb = a2.methods[a2.h1.strongest_baseline_cv] %}{% set MB = R.a2_more_baselines %}
+---
+title: "{{ R.title }}"
+---
+
+**Abstract**: Financial institutions publish sustainability claims that search and generative-AI systems increasingly place next to third-party text. We propose a leakage-safe claim–evidence auditing framework that extracts an institution's own sustainability claims, gathers third-party evidence dated before an audit cutoff, scores each claim against its most relevant evidence with natural language inference (NLI), and aggregates the result into an entity-level Trust Erosion Delta (ΔT) with evidence cards for human review. On held-out Climate-FEVER claims, ΔT detects contradicted claims with AUROC {{ prop.test.auroc|f }} (95% CI {{ prop.test.auroc_ci|ci }}), against {{ v1.test.auroc|f }} for the previous sentiment-gap formulation, but it is in effect zero-shot NLI ({{ sb.test.auroc|f }}) {% set _fc = R.a2_more_baselines.finetune.comparison_vs_proposed if (R.a2_more_baselines.finetune is defined and R.a2_more_baselines.finetune.comparison_vs_proposed is defined) else 'pending' %}{% if _fc != 'pending' %}and {{ {'better': 'is outperformed by', 'worse': 'outperforms', 'comparable': 'performs on par with'}[_fc] }} an NLI model fine-tuned on development data (mean AUROC {{ MB.finetune.test_auroc_mean|f }}){% endif %}. Calibration reduces expected calibration error from {{ x.calibration_selected_form.uncalibrated_rescaled.ece|f }} to {{ x.calibration_selected_form.platt.ece|f }}, and restricting scoring to the most relevant evidence reduces the influence of irrelevant passages (exploratory). A variance decomposition indicates that the zero-shot "trust" delta of an earlier pilot design varied mainly with the topic vocabulary of the retrieved text. In a pilot-scale external validation with {{ P.counts.analysed.positives|n }} financial institutions later subject to ESG-misstatement enforcement or advertising rulings and {{ P.counts.analysed.controls|n }} matched controls, ΔT did not anticipate enforcement (AUROC {{ P.h3.auroc|f }}, {{ P.h3.auroc_ci|ci }}; two-sided permutation p {{ P.h3.p_two_sided|p }}), and its highest-scoring evidence cards were mostly spurious. ΔT is therefore a transparent screening aid whose precision on financial web text is still low, not a predictor of regulatory action.
+
+**Keywords**: Greenwashing detection; Natural language inference; Claim verification; Financial institutions; Data leakage; ESG disclosure
+
+## 1. Introduction
+
+Banks, asset managers and pension funds market sustainability: net-zero targets, "ESG-integrated" assets, exclusion screens and green-finance pledges. These statements are hard for customers and investors to verify, which is the classic setting of information asymmetry {{ cite('akerlof1970') }}, and they work as signals only when they are costly to fake or easy to check {{ cite('spence1973', 'connelly2011') }}. Organisations can also adopt sustainability language ceremonially, decoupled from practice {{ cite('meyer1977') }}, and regulators have begun to act against misleading sustainability claims by financial institutions: the cases studied here include orders of the US Securities and Exchange Commission, civil-penalty proceedings and infringement notices of the Australian Securities and Investments Commission, and advertising rulings in the United Kingdom and the Netherlands. At the same time, information about institutions is increasingly synthesised by retrieval-augmented and generative search systems {{ cite('lewis2020rag', 'aggarwal2024') }}, which place an institution's own statements next to whatever third-party text they retrieve. A system that performs this comparison explicitly — claim by claim, with evidence dated and traceable — would let institutions and their auditors review the consistency of sustainability messaging; expert systems for fact verification {{ cite('saquete2020') }} and for financial misconduct detection {{ cite('hilal2022') }} provide the methodological backdrop.
+
+Earlier work in this line, including an unpublished pilot study, operationalised the gap between "projected" and "retrieved" image as a difference in sentiment, or as a distance between text embeddings, between an institution's marketing text and text retrieved with general versus adversarial queries. That design has three problems. It compares tone or topic rather than propositions; it was never evaluated against labelled data or real outcomes; and when adversarial queries contain words such as "greenwashing" or "fossil fuel", the measured gap can reflect the query vocabulary rather than the institution. More generally, studies that relate text-based indicators to later regulatory events risk leakage: evidence collected without a cutoff may already report the investigation it is supposed to anticipate {{ cite('kaufman2012') }}.
+
+We propose a leakage-safe claim–evidence auditing framework and formalise the **Trust Erosion Delta (ΔT)** — a name kept from the earlier work for a measure of detected contradiction, not of trust itself — as an NLI-based divergence between an institution's own sustainability claims and third-party evidence dated before an audit cutoff. The framework combines a claim gate, relevance-gated NLI scoring {{ cite('yin2019', 'laban2022') }}, calibration, a temporal leakage filter and evidence cards. Part A benchmarks it on public labelled data — environmental-claim detection {{ cite('stammbach2023') }} and claim–evidence verification on Climate-FEVER {{ cite('diggelmann2020') }} — against six families of baselines on identical splits and, after an independent review, against fine-tuned, factual-consistency and LLM-based verifiers. Part B applies it to financial institutions with verified ESG-misstatement enforcement and matched controls, using only claims and evidence that predate the earliest public report of the matter by {{ D.lag_months|n }} months. The analysis plan was fixed and version-controlled before any test-set evaluation. The scope is narrower than the title's reference to customer perception: we do not measure or attempt to shape how customers perceive institutions, but audit the consistency between institutions' own sustainability claims and the third-party text that customers, investors and AI-based search systems may encounter, and leave any effect on perception to future work. We ask four research questions:
+
+- **RQ1.** Does NLI-based claim–evidence scoring identify contradicted sustainability claims better than sentiment-gap, lexicon, similarity, zero-shot and supervised baselines?
+- **RQ2.** Which components — relevance gating, aggregation, calibration, evidence depth, model size — drive performance and robustness?
+- **RQ3.** Does an entity-level ΔT computed only from pre-cutoff information anticipate later ESG-misstatement enforcement against financial institutions?
+- **RQ4.** Did the previous design measure query vocabulary rather than institutions?
+
+The contributions are:
+
+1. **A computational auditing framework.** We formalise ΔT as a relevance-gated, calibrated NLI divergence between owned claims and dated third-party evidence, specify a leakage-safe temporal protocol with an automated and tested leakage filter, and implement it so that it runs on a laptop and produces evidence cards for human review.
+2. **A benchmark with strong baselines.** On identical splits with cross-validated model selection and a single held-out evaluation, NLI-based scoring far outperforms the previous sentiment-gap ΔT and lexicon, TF-IDF and embedding-distance measures. The proposed scorer is, however, equivalent to zero-shot NLI and {{ {'better': 'is outperformed by', 'worse': 'better than', 'comparable': 'on par with', 'pending': 'not compared with'}[_fc] }} a verifier fine-tuned on development data; calibration and relevance gating are what the framework adds, and their benefits are modest.
+3. **A measurement-validity diagnostic.** An institution × topic variance decomposition indicates that the earlier zero-shot "trust" delta varied mainly with the vocabulary of the retrieved text rather than with institutions.
+4. **A transparent external validation with a negative result.** Of {{ P.sample|length|n }} enforcement cases verified from regulators' own documents, {{ P.counts.analysed.positives|n }} could be analysed against matched controls. ΔT computed from pre-cutoff public evidence did not anticipate enforcement, and the evidence cards suggest why: contradiction in public text is not the same as the conduct–communication gaps that regulators act on, and off-the-shelf NLI produces spurious contradictions on financial web text.
+
+Section 2 reviews related work, Section 3 formalises ΔT, Section 4 describes the method and Section 5 the experimental setup. Sections 6 and 7 report the benchmark and the external validation. Section 8 discusses implications, limitations and ethics, and Section 9 concludes.
+
+{% include 'sec2_related.md.j2' %}
+
+{% include 'sec3_formulation.md.j2' %}
+
+{% include 'sec4_method.md.j2' %}
+
+{% include 'sec5_setup.md.j2' %}
+
+{% include 'sec6_results_a.md.j2' %}
+
+{% include 'sec7_results_b.md.j2' %}
+
+{% include 'sec8_discussion.md.j2' %}
+
+## Data and code availability
+
+The code, configuration, collection logs, derived data (short evidence excerpts with source links and dates, regulator-case records, claim- and institution-level scores), the commit history of the analysis plan, and the scripts that generate every number, table and figure will be provided in a public repository upon acceptance. Full web pages and owned-page text are not redistributed; the scripts re-collect them from the Internet Archive.
+
+{% include 'appendix.md.j2' %}
+
+## Declaration of generative AI and AI-assisted technologies in the writing process
+
+{{ R.ai_declaration|txt }}
+
+## References
+
+{{ bibliography() }}

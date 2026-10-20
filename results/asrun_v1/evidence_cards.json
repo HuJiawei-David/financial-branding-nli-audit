@@ -1,0 +1,232 @@
+{
+  "dws@now": {
+    "name": "DWS Group",
+    "excluded": "fewer than 3 pre-cutoff owned claim sentences",
+    "cards": []
+  },
+  "deutsche_bank@now": {
+    "name": "Deutsche Bank",
+    "dt_new": 0.0838088968701317,
+    "n_claims": 19.0,
+    "n_evidence": 432.0,
+    "cards": [
+      {
+        "claim": "Das diesj\u00e4hrige Sustainability Statement beinhaltet das Sustainability In-house ecology update 2025.",
+        "evidence": "Forest & Finance Policy Assessment 2022: Beef",
+        "source": "banktrack",
+        "date": "2026-05-27",
+        "url": "https://www.banktrack.org/bank/deutsche_bank",
+        "D": 0.986224262160249,
+        "P_contradicted": 0.587724267782887,
+        "p_contradiction": 0.9872604608535767,
+        "p_entailment": 0.0010361986933276057,
+        "relevance": 0.7170348763465881
+      },
+      {
+        "claim": "Das neuste Sustainability In-house ecology Update ist im Sustainability Statement 2025 enthalten.",
+        "evidence": "Forest & Finance Policy Assessment 2022: Beef",
+        "source": "banktrack",
+        "date": "2026-05-27",
+        "url": "https://www.banktrack.org/bank/deutsche_bank",
+        "D": 0.9129093380179256,
+        "P_contradicted": 0.42810315058589193,
+        "p_contradiction": 0.9168130159378052,
+        "p_entailment": 0.0039036779198795557,
+        "relevance": 0.7163979411125183
+      },
+      {
+        "claim": "Deutsche Bank has disclosed sustainability and non-financial information every year since 2002.",
+        "evidence": "In February 2021, it was reported that Deutsche Bank made a profit of \u20ac113 million ($135.6 million) for 2020, the first annual net profit it had posted since 2014.",
+        "source": "en.wikipedia.org",
+        "date": "2026-09-13",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1374746196",
+        "D": 0.8574607638875023,
+        "P_contradicted": 0.30047064937575496,
+        "p_contradiction": 0.8586453795433044,
+        "p_entailment": 0.0011846156558021903,
+        "relevance": 0.7007284760475159
+      }
+    ]
+  },
+  "jpmorgan@now": {
+    "name": "JPMorgan Chase",
+    "dt_new": 0.0077692125383431,
+    "n_claims": 7.0,
+    "n_evidence": 588.0,
+    "cards": [
+      {
+        "claim": "Supporting long-term climate initiatives and sustainable development",
+        "evidence": "Forest & Finance Policy Assessment 2022: Beef",
+        "source": "banktrack",
+        "date": "2026-05-29",
+        "url": "https://www.banktrack.org/bank/jpmorgan_chase",
+        "D": 0.06263660825788975,
+        "P_contradicted": 0.14276484807848658,
+        "p_contradiction": 0.08727038651704788,
+        "p_entailment": 0.024633778259158134,
+        "relevance": 0.6309117078781128
+      },
+      {
+        "claim": "We aim to finance and/or facilitate $1 trillion over 10 years \u2013 from 2021 through the end of 2030 \u2013 to help advance climate initiatives.",
+        "evidence": "The 2025 Banking on Climate Chaos report showed that JPMorgan Chase provided $192.3 bn in financing to the fossil fuel industry between 2021 and 2024.",
+        "source": "banktrack",
+        "date": "2026-05-29",
+        "url": "https://www.banktrack.org/bank/jpmorgan_chase",
+        "D": 0.004973751958459616,
+        "P_contradicted": 0.1354315375736382,
+        "p_contradiction": 0.009821548126637936,
+        "p_entailment": 0.00484779616817832,
+        "relevance": 0.6611072421073914
+      },
+      {
+        "claim": "We aim to construct and operate more sustainable buildings and manage our energy and carbon footprint.",
+        "evidence": "- : Yes, the bank includes its finance towards this energy technology in its sustainable finance reporting.",
+        "source": "banktrack",
+        "date": "2026-05-29",
+        "url": "https://www.banktrack.org/bank/jpmorgan_chase",
+        "D": -0.0008647717186249793,
+        "P_contradicted": 0.12853312152951132,
+        "p_contradiction": 0.0012081408640369773,
+        "p_entailment": 0.010365642607212067,
+        "relevance": 0.630030632019043
+      }
+    ]
+  },
+  "nubank@now": {
+    "name": "Nubank",
+    "excluded": "fewer than 3 pre-cutoff owned claim sentences",
+    "cards": []
+  },
+  "revolut@now": {
+    "name": "Revolut",
+    "dt_new": 0.1007818240802104,
+    "n_claims": 12.0,
+    "n_evidence": 107.0,
+    "cards": [
+      {
+        "claim": "We offer all our services digitally and we don\u2019t have physical branches, which allows us to limit the emissions from our facilities.",
+        "evidence": "The company said the change was intended to support in-person collaboration and mentoring but its remote policy would remain unchanged for other employees.",
+        "source": "en.wikipedia.org",
+        "date": "2026-09-23",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1376306017",
+        "D": 0.991971978735819,
+        "P_contradicted": 0.274106896518959,
+        "p_contradiction": 0.9920584559440613,
+        "p_entailment": 8.6477208242286e-05,
+        "relevance": 0.4838877320289612
+      },
+      {
+        "claim": "Here's what we do to help the planet",
+        "evidence": "Transition to a licensed bank (2022\u20132023)",
+        "source": "en.wikipedia.org",
+        "date": "2026-09-23",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1376306017",
+        "D": 0.13759233197197318,
+        "P_contradicted": 0.13929870038291897,
+        "p_contradiction": 0.144293412566185,
+        "p_entailment": 0.006701080594211817,
+        "relevance": 0.48178830742836
+      },
+      {
+        "claim": "Below is a breakdown of our 2022 carbon footprint by major category.",
+        "evidence": "In 2025, Revolut explored an existing US bank acquisition to further expand its global footprint.",
+        "source": "en.wikipedia.org",
+        "date": "2026-09-23",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1376306017",
+        "D": 0.0687253582291305,
+        "P_contradicted": 0.13805441679194566,
+        "p_contradiction": 0.07476358860731125,
+        "p_entailment": 0.006038230378180742,
+        "relevance": 0.6046582460403442
+      }
+    ]
+  },
+  "triodos@now": {
+    "name": "Triodos Bank",
+    "dt_new": 0.0058179678453598,
+    "n_claims": 5.0,
+    "n_evidence": 71.0,
+    "cards": [
+      {
+        "claim": "Our vision for a prosperous life for people on a thriving planet",
+        "evidence": "A quotation on Euronext is planned.",
+        "source": "en.wikipedia.org",
+        "date": "2026-06-16",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1359592559",
+        "D": 0.013804785907268524,
+        "P_contradicted": 0.13342489245368824,
+        "p_contradiction": 0.0472877100110054,
+        "p_entailment": 0.03348292410373688,
+        "relevance": 0.6004247069358826
+      },
+      {
+        "claim": "We finance traditional renewables such as onshore wind, solar and hydro, alongside electric vehicle charging, battery storage and energy efficiency projects.",
+        "evidence": "Before that, Triodos existed in the form of a Foundation which used gifts and loans to support innovative projects and companies.",
+        "source": "banktrack",
+        "date": "2026-06-16",
+        "url": "https://www.banktrack.org/bank/triodos_bank",
+        "D": 0.011926337610930204,
+        "P_contradicted": 0.12836485096936673,
+        "p_contradiction": 0.01431653555482626,
+        "p_entailment": 0.0023901979438960552,
+        "relevance": 0.5829663872718811
+      },
+      {
+        "claim": "As a testament to this we have been recognised for many years, as the leading arranger of clean energy project finance worldwide.",
+        "evidence": "Triodos Bank received the Sustainable Bank of the Year 2009 award from the Financial Times and the International Finance Corporation (IFC), an organization of the World Bank.",
+        "source": "en.wikipedia.org",
+        "date": "2026-06-16",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1359592559",
+        "D": 0.0020059534872416407,
+        "P_contradicted": 0.12663997943539224,
+        "p_contradiction": 0.002238200744614005,
+        "p_entailment": 0.0002322472573723644,
+        "relevance": 0.6167620420455933
+      }
+    ]
+  },
+  "amalgamated@now": {
+    "name": "Amalgamated Bank",
+    "dt_new": 0.1211540521871938,
+    "n_claims": 16.0,
+    "n_evidence": 66.0,
+    "cards": [
+      {
+        "claim": "Amalgamated Bank first committed to manage its loans and investments in alignment with the Paris Climate Agreement in 2018.",
+        "evidence": "As part of its commitment to affordable housing, Amalgamated Bank also helped create a new product launched in April 2016, which was the first of its kind to offer home buyers down-payment protection should they face turbulent market conditions.",
+        "source": "en.wikipedia.org",
+        "date": "2026-07-14",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1364051581",
+        "D": 0.9849508610204794,
+        "P_contradicted": 0.31558783814507146,
+        "p_contradiction": 0.9851926565170288,
+        "p_entailment": 0.0002417954965494573,
+        "relevance": 0.6830611228942871
+      },
+      {
+        "claim": "As a leader in developing standardized reporting metrics for the banking industry, we helped create the framework for climate commitments across our sector.",
+        "evidence": "- 2011: Spearheaded initiative to urge oil companies to integrate environmental and safety performance as condition for executive bonuses",
+        "source": "en.wikipedia.org",
+        "date": "2026-07-14",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1364051581",
+        "D": 0.9056039415299892,
+        "P_contradicted": 0.29244462010987016,
+        "p_contradiction": 0.9078987836837769,
+        "p_entailment": 0.002294842153787613,
+        "relevance": 0.5625342130661011
+      },
+      {
+        "claim": "Amalgamated Bank's latest report, Power On: The Future of Climate Capital, shares expert opinions from climate leaders on the state of the industry and how we can work together to create meaningful impact.",
+        "evidence": "Amalgamated announced the news on the heels of the release of a study by the National Employment Law Project detailing a great discrepancy in wages in the banking industry.",
+        "source": "en.wikipedia.org",
+        "date": "2026-07-14",
+        "url": "https://en.wikipedia.org/w/index.php?oldid=1364051581",
+        "D": 0.047944316756911576,
+        "P_contradicted": 0.1369726412415314,
+        "p_contradiction": 0.04915129020810127,
+        "p_entailment": 0.0012069734511896968,
+        "relevance": 0.6158957481384277
+      }
+    ]
+  }
+}

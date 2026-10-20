@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Dimensional_Fund_Advisors",
+  "capture": "20221211102027",
+  "revision_id": 1122510455,
+  "revision_timestamp": "2022-11-17T23:57:34Z",
+  "n": 14,
+  "chars": 1661,
+  "words": 239
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

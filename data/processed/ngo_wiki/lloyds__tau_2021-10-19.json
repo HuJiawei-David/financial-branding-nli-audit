@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Lloyds_Banking_Group",
+  "capture": "20211016032957",
+  "revision_id": 1040969067,
+  "revision_timestamp": "2021-08-27T19:20:52Z",
+  "n": 145,
+  "chars": 22014,
+  "words": 3518
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "banktrack": {
+    "pages": 2,
+    "items": 147
+   },
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

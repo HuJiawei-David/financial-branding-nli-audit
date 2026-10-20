@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# re-downloaded or recomputed; never commit
+data/raw/http/
+data/raw/datasets/
+data/raw/regulators/
+data/raw/lexicons/*.csv
+data/processed/owned/
+data/processed/*_cache/
+data/processed/a2_*.parquet
+results/models/
+paper/build/*.html
+paper/build/pages/
+paper/build/print.css
+logs/*.log
+logs/*.out
+logs/*.done
+*.tmp

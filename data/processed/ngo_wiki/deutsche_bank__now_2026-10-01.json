@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Deutsche_Bank",
+  "capture": "20260926172831",
+  "revision_id": 1374746196,
+  "revision_timestamp": "2026-09-13T22:12:37Z",
+  "n": 346,
+  "chars": 56615,
+  "words": 8890
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "banktrack": {
+    "pages": 1,
+    "items": 101
+   },
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

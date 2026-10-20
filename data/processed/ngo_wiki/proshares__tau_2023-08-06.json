@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "ProShares",
+  "capture": "20230307074234",
+  "revision_id": 1133319285,
+  "revision_timestamp": "2023-01-13T05:38:56Z",
+  "n": 5,
+  "chars": 494,
+  "words": 69
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

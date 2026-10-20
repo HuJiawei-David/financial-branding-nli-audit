@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Triodos_Bank",
+  "capture": "20260827041107",
+  "revision_id": 1359592559,
+  "revision_timestamp": "2026-06-16T03:32:47Z",
+  "n": 51,
+  "chars": 6404,
+  "words": 992
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "banktrack": {
+    "pages": 1,
+    "items": 20
+   },
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "secondary_tasks": {
+  "claim_3class_macro_f1": {
+   "\u0394T features + multinomial LR": 0.5630330507917735,
+   "LR (bge pair features)": 0.5123652513289819,
+   "n_test": 276,
+   "confusion_\u0394T": [
+    [
+     103,
+     5,
+     23
+    ],
+    [
+     16,
+     20,
+     14
+    ],
+    [
+     35,
+     14,
+     46
+    ]
+   ],
+   "labels": [
+    "SUPPORTS",
+    "REFUTES",
+    "NOT_ENOUGH_INFO"
+   ]
+  },
+  "evidence_3class_macro_f1": {
+   "zero-shot NLI argmax (DeBERTa-v3-base)": 0.4485631938767893,
+   "NLI + relevance, multinomial LR": 0.4315633509197922,
+   "n_test_pairs": 1535,
+   "confusion_zero_shot": [
+    [
+     49,
+     25,
+     302
+    ],
+    [
+     0,
+     82,
+     63
+    ],
+    [
+     25,
+     174,
+     815
+    ]
+   ],
+   "labels": [
+    "SUPPORTS",
+    "REFUTES",
+    "NOT_ENOUGH_INFO"
+   ]
+  }
+ },
+ "refutes_only_sensitivity": {
+  "\u0394T-new (calibrated)": 0.7032684824902724,
+  "\u0394T-v1 (FinBERT-tone gap)": 0.42140077821011673,
+  "max-contradiction (DeBERTa-v3-base)": 0.7152529182879377
+ }
+}

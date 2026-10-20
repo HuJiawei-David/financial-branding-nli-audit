@@ -1,0 +1,15 @@
+## 4. Method: a leakage-safe claim–evidence auditing pipeline
+
+Fig. 1 shows the pipeline. It has five components; the first three are benchmarked on public labelled data (Part A), and the whole pipeline is applied to financial institutions under a temporal design (Part B).
+
+![Fig. 1. Leakage-safe claim–evidence auditing pipeline. Owned content and third-party evidence are restricted to items dated before the audit cutoff τ; claims are matched to their most relevant admissible evidence and scored with NLI; claim divergences are averaged into the Trust Erosion Delta ΔT and exposed as evidence cards.](figures/fig1_pipeline.png){width=16cm}
+
+**(i) Claim gate.** Owned sentences are scored by a logistic regression on a normalised sentence embedding (bge-small-en-v1.5) and the zero-shot NLI log-odds that the sentence entails "This text makes a claim about environmental or climate performance."; the regularisation strength and threshold are chosen on the validation split of the environmental-claims dataset, and the embedding is reused for relevance scoring.
+
+**(ii) Evidence retrieval and leakage control.** Evidence items with reliable dates (Section 5.4) are restricted to $[\tau - W, \tau]$ and passed through the leakage filter $\Lambda$, which removes items dated after $\tau$, items naming the institution together with a regulator of its jurisdiction, and items containing a subject term of the specific enforcement matter (e.g. the fund or complainant). The same rules apply to a positive and its matched controls, and a unit test re-checks every retained item.
+
+**(iii) Relevance-gated NLI scoring.** Each claim is compared only with its $k$ most relevant admissible items by cosine similarity of bge-small embeddings, and each pair is scored by an NLI cross-encoder (DeBERTa-v3-base fine-tuned on MNLI, FEVER-NLI and ANLI). Relevance gating serves two purposes: it bounds the cost to $k$ cross-encoder passes per claim, and it reduces the influence of unrelated evidence — the normal output of broad retrieval — which can dilute or spuriously trigger contradiction (exploratory evidence in Section 6.4).
+
+**(iv) Aggregation and calibration.** Pair scores are aggregated to the claim-level divergence $D(c)$ and to the entity-level $\Delta T$ (Section 3.2). A logistic calibration layer fitted on labelled claim–evidence data converts the divergence (Platt scaling) or all claim-level aggregates (stacking variant) into a probability that the claim is contradicted by its evidence, which is shown to analysts next to $D(c)$.
+
+**(v) Evidence cards and operating points.** For each institution the pipeline lists the claims with the highest divergence, each with its strongest contradicting evidence (excerpt, source, date, NLI probabilities, relevance), and flags institutions at fixed operating points (Section 7.5). This is the sensing and quantification layer of a monitoring loop (sense → quantify → act); the action layer is organisational and was not tested.

@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Colonial_First_State",
+  "capture": "20211010032343",
+  "revision_id": 1041875751,
+  "revision_timestamp": "2021-09-02T01:34:11Z",
+  "n": 5,
+  "chars": 965,
+  "words": 145
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

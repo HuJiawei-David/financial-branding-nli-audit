@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Capital_Group_Companies",
+  "capture": "20210416152649",
+  "revision_id": 1017796857,
+  "revision_timestamp": "2021-04-14T17:04:40Z",
+  "n": 35,
+  "chars": 4194,
+  "words": 649
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Pendal_Group",
+  "capture": "20220618121948",
+  "revision_id": 1089928499,
+  "revision_timestamp": "2022-05-26T11:36:57Z",
+  "n": 133,
+  "chars": 17856,
+  "words": 2799
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

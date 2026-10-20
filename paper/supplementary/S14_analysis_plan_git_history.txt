@@ -1,0 +1,8 @@
+e32f85f 2026-10-20 09:23:10 +1300 Post-review revisions: stronger verifiers (fine-tuned DeBERTa, MiniCheck, Qwen), Part B sensitivity analyses, variance-share confound correction, model metadata script, documentation updates
+29db7f5 2026-10-19 23:44:19 +1300 Archive as-run Part B results; declare V5 crawler-defect correction before re-collection
+de46fc0 2026-10-19 22:49:40 +1300 Part B collection complete (owned, Wikipedia revisions, NGO profiles); volume-only additions; GDELT stopped
+aa116c8 2026-10-19 16:14:18 +1300 Part A extras, figures, cost benchmark, manuscript templates (sections 2-6), Part B scorer updates
+cf96e79 2026-10-19 15:29:52 +1300 A2 test evaluated once; Part B evidence sources extended (Wikipedia revisions, NGO pages); verified event dates
+0b98bb0 2026-10-19 15:18:03 +1300 A1 done; A2 CV selection frozen before test evaluation; event dates verified
+da09269 2026-10-19 14:51:13 +1300 Part B case verification, collectors, recovery after hibernation
+f60425d 2026-10-19 13:47:45 +1300 Analysis plan (pre-registration) fixed before any test-set evaluation; smoke-test scaffolding

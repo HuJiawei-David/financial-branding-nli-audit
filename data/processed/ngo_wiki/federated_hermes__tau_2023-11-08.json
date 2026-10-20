@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Federated_Hermes",
+  "capture": "20231030201839",
+  "revision_id": 1173946078,
+  "revision_timestamp": "2023-09-05T10:06:52Z",
+  "n": 19,
+  "chars": 2948,
+  "words": 420
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

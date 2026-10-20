@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Macquarie_Group",
+  "capture": "20210905162042",
+  "revision_id": 1038435231,
+  "revision_timestamp": "2021-08-12T14:48:22Z",
+  "n": 93,
+  "chars": 15072,
+  "words": 2200
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

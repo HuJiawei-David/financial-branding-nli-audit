@@ -1,0 +1,78 @@
+# Candidate references. Each is verified by src/refs.py against Crossref (DOI), DataCite (arXiv DOI) or
+# OpenAlex (title search); the bibliography is generated from the fetched metadata only.
+# `title` and `first_author`/`year` are the expected values used for matching.
+- {key: akerlof1970, doi: 10.2307/1879431, title: "The Market for Lemons: Quality Uncertainty and the Market Mechanism", first_author: Akerlof, year: 1970}
+- {key: spence1973, doi: 10.2307/1882010, title: "Job Market Signaling", first_author: Spence, year: 1973}
+- {key: meyer1977, doi: 10.1086/226550, title: "Institutionalized Organizations: Formal Structure as Myth and Ceremony", first_author: Meyer, year: 1977}
+- {key: lyon2015, doi: 10.1177/1086026615575332, title: "The Means and End of Greenwash", first_author: Lyon, year: 2015}
+- {key: delmas2011, doi: 10.1525/cmr.2011.54.1.64, title: "The Drivers of Greenwashing", first_author: Delmas, year: 2011}
+- {key: marquis2016, doi: 10.1287/orsc.2015.1039, title: "Scrutiny, Norms, and Selective Disclosure: A Global Study of Greenwashing", first_author: Marquis, year: 2016}
+- {key: connelly2011, doi: 10.1177/0149206310388419, title: "Signaling Theory: A Review and Assessment", first_author: Connelly, year: 2011}
+- {key: erdem1998, doi: 10.1207/s15327663jcp0702_02, title: "Brand Equity as a Signaling Phenomenon", first_author: Erdem, year: 1998}
+- {key: chen2013, doi: 10.1007/s10551-012-1360-0, title: "Greenwash and Green Trust: The Mediation Effects of Green Consumer Confusion and Green Perceived Risk", first_author: Chen, year: 2013}
+- {key: szabo2021, doi: 10.1007/s10551-020-04461-0, title: "Perceived Greenwashing: The Effects of Green Marketing on Environmental and Product Perceptions", first_author: Szabo, year: 2021}
+- {key: kim2015, doi: 10.1287/orsc.2014.0949, title: "Greenwash vs. Brownwash: Exaggeration and Undue Modesty in Corporate Sustainability Disclosure", first_author: Kim, year: 2015}
+- {key: yu2020, doi: 10.1016/j.ribaf.2020.101192, title: "Greenwashing in environmental, social and governance disclosures", first_author: Yu, year: 2020}
+- {key: berg2022, doi: 10.1093/rof/rfac033, title: "Aggregate Confusion: The Divergence of ESG Ratings", first_author: Berg, year: 2022}
+- {key: gatzert2015, doi: 10.1016/j.emj.2015.07.001, title: "The impact of corporate reputation and reputation damaging events on financial performance: Empirical evidence from the literature", first_author: Gatzert, year: 2015}
+- {key: moodaley2023, doi: 10.3390/su15021481, title: "Greenwashing, Sustainability Reporting, and Artificial Intelligence: A Systematic Literature Review", first_author: Moodaley, year: 2023}
+- {key: webersinke2021, arxiv: "2110.12010", title: "ClimateBert: A Pretrained Language Model for Climate-Related Text", first_author: Webersinke, year: 2021}
+- {key: stammbach2023, doi: 10.18653/v1/2023.acl-short.91, title: "Environmental Claim Detection", first_author: Stammbach, year: 2023}
+- {key: diggelmann2020, arxiv: "2012.00614", title: "CLIMATE-FEVER: A Dataset for Verification of Real-World Climate Claims", first_author: Diggelmann, year: 2020}
+- {key: bingler2022, doi: 10.1016/j.frl.2022.102776, title: "Cheap talk and cherry-picking: What ClimateBert has to say on corporate climate risk disclosures", first_author: Bingler, year: 2022}
+- {key: luccioni2020, arxiv: "2011.08073", title: "Analyzing Sustainability Reports Using Natural Language Processing", first_author: Luccioni, year: 2020}
+- {key: kolbel2024, doi: 10.1093/jjfinec/nbac027, title: "Ask BERT: How Regulatory Disclosure of Transition and Physical Climate Risks Affects the CDS Term Structure", first_author: Kölbel, year: 2024}
+- {key: schimanski2024, doi: 10.1016/j.frl.2024.104979, title: "Bridging the gap in ESG measurement: Using NLP to quantify environmental, social, and governance communication", first_author: Schimanski, year: 2024}
+- {key: leippold2024, arxiv: "2401.12566", title: "Automated Fact-Checking of Climate Change Claims with Large Language Models", first_author: Leippold, year: 2024}
+- {key: ni2023, arxiv: "2307.15770", title: "CHATREPORT: Democratizing Sustainability Disclosure Analysis through LLM-based Tools", first_author: Ni, year: 2023}
+- {key: huang2023, doi: 10.1111/1911-3846.12832, title: "FinBERT: A Large Language Model for Extracting Information from Financial Text", first_author: Huang, year: 2023}
+- {key: araci2019, arxiv: "1908.10063", title: "FinBERT: Financial Sentiment Analysis with Pre-trained Language Models", first_author: Araci, year: 2019}
+- {key: yang2020, arxiv: "2006.08097", title: "FinBERT: A Pretrained Language Model for Financial Communications", first_author: Yang, year: 2020}
+- {key: loughran2011, doi: 10.1111/j.1540-6261.2010.01625.x, title: "When Is a Liability Not a Liability? Textual Analysis, Dictionaries, and 10-Ks", first_author: Loughran, year: 2011}
+- {key: hutto2014, doi: 10.1609/icwsm.v8i1.14550, title: "VADER: A Parsimonious Rule-Based Model for Sentiment Analysis of Social Media Text", first_author: Hutto, year: 2014}
+- {key: malo2014, doi: 10.1002/asi.23062, title: "Good debt or bad debt: Detecting semantic orientations in economic texts", first_author: Malo, year: 2014}
+- {key: thorne2018, doi: 10.18653/v1/N18-1074, title: "FEVER: a Large-scale Dataset for Fact Extraction and VERification", first_author: Thorne, year: 2018}
+- {key: williams2018, doi: 10.18653/v1/N18-1101, title: "A Broad-Coverage Challenge Corpus for Sentence Understanding through Inference", first_author: Williams, year: 2018}
+- {key: bowman2015, doi: 10.18653/v1/D15-1075, title: "A large annotated corpus for learning natural language inference", first_author: Bowman, year: 2015}
+- {key: nie2020, doi: 10.18653/v1/2020.acl-main.441, title: "Adversarial NLI: A New Benchmark for Natural Language Understanding", first_author: Nie, year: 2020}
+- {key: he2021, arxiv: "2006.03654", title: "DeBERTa: Decoding-enhanced BERT with Disentangled Attention", first_author: He, year: 2020}
+- {key: he2023, arxiv: "2111.09543", title: "DeBERTaV3: Improving DeBERTa using ELECTRA-Style Pre-Training with Gradient-Disentangled Embedding Sharing", first_author: He, year: 2021}
+- {key: lewis2020bart, doi: 10.18653/v1/2020.acl-main.703, title: "BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension", first_author: Lewis, year: 2020}
+- {key: yin2019, doi: 10.18653/v1/D19-1404, title: "Benchmarking Zero-shot Text Classification: Datasets, Evaluation and Entailment Approach", first_author: Yin, year: 2019}
+- {key: reimers2019, doi: 10.18653/v1/D19-1410, title: "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks", first_author: Reimers, year: 2019}
+- {key: xiao2023, arxiv: "2309.07597", title: "C-Pack: Packed Resources For General Chinese Embeddings", first_author: Xiao, year: 2023}
+- {key: wang2020minilm, arxiv: "2002.10957", title: "MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers", first_author: Wang, year: 2020}
+- {key: laban2022, doi: 10.1162/tacl_a_00453, title: "SummaC: Re-Visiting NLI-based Models for Inconsistency Detection in Summarization", first_author: Laban, year: 2022}
+- {key: manakul2023, doi: 10.18653/v1/2023.emnlp-main.557, title: "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models", first_author: Manakul, year: 2023}
+- {key: kryscinski2020, doi: 10.18653/v1/2020.emnlp-main.750, title: "Evaluating the Factual Consistency of Abstractive Text Summarization", first_author: Kryscinski, year: 2020}
+- {key: honovich2022, doi: 10.18653/v1/2022.naacl-main.287, title: "TRUE: Re-evaluating Factual Consistency Evaluation", first_author: Honovich, year: 2022}
+- {key: lewis2020rag, arxiv: "2005.11401", title: "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks", first_author: Lewis, year: 2020}
+- {key: guo2022survey, doi: 10.1162/tacl_a_00454, title: "A Survey on Automated Fact-Checking", first_author: Guo, year: 2022}
+- {key: wadden2020, doi: 10.18653/v1/2020.emnlp-main.609, title: "Fact or Fiction: Verifying Scientific Claims", first_author: Wadden, year: 2020}
+- {key: ji2023, doi: 10.1145/3571730, title: "Survey of Hallucination in Natural Language Generation", first_author: Ji, year: 2023}
+- {key: aggarwal2024, arxiv: "2311.09735", title: "GEO: Generative Engine Optimization", first_author: Aggarwal, year: 2023}
+- {key: guo2017, arxiv: "1706.04599", title: "On Calibration of Modern Neural Networks", first_author: Guo, year: 2017}
+- {key: niculescu2005, doi: 10.1145/1102351.1102430, title: "Predicting good probabilities with supervised learning", first_author: Niculescu-Mizil, year: 2005}
+- {key: naeini2015, doi: 10.1609/aaai.v29i1.9602, title: "Obtaining Well Calibrated Probabilities Using Bayesian Binning", first_author: Naeini, year: 2015}
+- {key: brier1950, doi: "10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2", title: "Verification of forecasts expressed in terms of probability", first_author: Brier, year: 1950}
+- {key: delong1988, doi: 10.2307/2531595, title: "Comparing the Areas under Two or More Correlated Receiver Operating Characteristic Curves: A Nonparametric Approach", first_author: DeLong, year: 1988}
+- {key: sun2014, doi: 10.1109/LSP.2014.2337313, title: "Fast Implementation of DeLong's Algorithm for Comparing the Areas Under Correlated Receiver Operating Characteristic Curves", first_author: Sun, year: 2014}
+- {key: mcnemar1947, doi: 10.1007/BF02295996, title: "Note on the sampling error of the difference between correlated proportions or percentages", first_author: McNemar, year: 1947}
+- {key: holm1979, title: "A Simple Sequentially Rejective Multiple Test Procedure", first_author: Holm, year: 1979}
+- {key: efron1979, doi: 10.1214/aos/1176344552, title: "Bootstrap Methods: Another Look at the Jackknife", first_author: Efron, year: 1979}
+- {key: dietterich1998, doi: 10.1162/089976698300017197, title: "Approximate Statistical Tests for Comparing Supervised Classification Learning Algorithms", first_author: Dietterich, year: 1998}
+- {key: varma2006, doi: 10.1186/1471-2105-7-91, title: "Bias in error estimation when using cross-validation for model selection", first_author: Varma, year: 2006}
+- {key: saito2015, doi: 10.1371/journal.pone.0118432, title: "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets", first_author: Saito, year: 2015}
+- {key: pedregosa2011, arxiv: "1201.0490", title: "Scikit-learn: Machine Learning in Python", first_author: Pedregosa, year: 2011}
+- {key: wolf2020, doi: 10.18653/v1/2020.emnlp-demos.6, title: "Transformers: State-of-the-Art Natural Language Processing", first_author: Wolf, year: 2020}
+- {key: kaufman2012, doi: 10.1145/2382577.2382579, title: "Leakage in data mining", first_author: Kaufman, year: 2012}
+- {key: johri2025, doi: 10.3389/frai.2025.1718854, title: "Enhancing audit quality and reducing costs: the impact of AI in banking and financial services", first_author: Johri, year: 2025, self_citation: true}
+- {key: sayal2025, doi: 10.1016/j.joitmc.2025.100573, title: "Optimizing audit processes through open innovation: Leveraging emerging technologies for enhanced accuracy and efficiency", first_author: Sayal, year: 2025, self_citation: true}
+- {key: ali2025, doi: 10.12688/f1000research.155388.1, title: "The emergence of green finance a conceptual framework for environmental sustainability: innovation viewpoint", first_author: Ali, year: 2025, self_citation: true}
+- {key: ahmad2025, doi: 10.1007/978-3-031-97962-0_1, title: "Introduction and Brief History of Sustainable Finance", first_author: Ahmad, year: 2025, self_citation: true}
+- {key: saquete2020, doi: 10.1016/j.eswa.2019.112943, title: "Fighting post-truth using natural language processing: A review and open challenges", first_author: Saquete, year: 2020}
+- {key: vilas2024, doi: 10.1016/j.eswa.2024.123288, title: "The limited role of sustainability in mutual fund investor decisions: A machine learning approach", first_author: Vilas, year: 2024}
+- {key: evans2021, doi: 10.1016/j.eswa.2020.114351, title: "Credibility assessment of financial stock tweets", first_author: Evans, year: 2021}
+- {key: hilal2022, doi: 10.1016/j.eswa.2021.116429, title: "Financial Fraud: A Review of Anomaly Detection Techniques and Recent Advances", first_author: Hilal, year: 2022}
+- {key: tang2024, doi: 10.18653/v1/2024.emnlp-main.499, title: "MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents", first_author: Tang, year: 2024}
+- {key: qwen2024, arxiv: "2412.15115", title: "Qwen2.5 Technical Report", first_author: Qwen, year: 2024}

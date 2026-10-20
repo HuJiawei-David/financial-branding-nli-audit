@@ -1,0 +1,15 @@
+# Public labelled datasets (Part A). Parquet files are fetched from the Hugging Face hub.
+environmental_claims:
+  repo: climatebert/environmental_claims
+  files: {train: data/train-00000-of-00001-98aa5228a06a17d0.parquet,
+          validation: data/validation-00000-of-00001-2553e47d408fab28.parquet,
+          test: data/test-00000-of-00001-79fd931297fff765.parquet}
+  licence: CC BY-NC-SA 4.0 (per dataset card; verified at run time)
+climate_fever:
+  repo: tdiggelm/climate_fever
+  files: {test: data/test-00000-of-00001.parquet}
+  licence: unknown on card; original release under CC BY-SA / research use (see DATA_LICENSES.md)
+financial_phrasebank:
+  repo: takala/financial_phrasebank
+  files: {zip: data/FinancialPhraseBank-v1.0.zip}
+  licence: CC BY-NC-SA 3.0

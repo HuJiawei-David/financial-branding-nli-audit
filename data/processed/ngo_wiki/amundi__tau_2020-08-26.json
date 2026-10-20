@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Amundi",
+  "capture": "20200709131058",
+  "revision_id": 964243356,
+  "revision_timestamp": "2020-06-24T11:00:04Z",
+  "n": 123,
+  "chars": 19326,
+  "words": 3005
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

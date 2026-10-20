@@ -1,0 +1,60 @@
+# Leakage filter for Part B evidence (applied identically to a positive and its matched controls).
+# An evidence item is removed if (i) it is dated after tau, or (ii) its title names the entity together with
+# a regulator term of the entity's jurisdiction (or of the case), or (iii) its title contains a subject term of
+# the matched case or a global enforcement-reporting phrase.
+regulator_terms:
+  US: [SEC, "Securities and Exchange Commission", "Wells notice"]
+  AU: [ASIC, "Australian Securities and Investments Commission", "Federal Court"]
+  UK: [ASA, "Advertising Standards", "watchdog"]
+  NL: ["Reclame Code", RCC, AFM, ACM]
+  DE: [BaFin, prosecutor, prosecutors]
+global_subject_terms:
+  - greenwashing probe
+  - greenwashing investigation
+  - greenwashing fine
+  - greenwashing charges
+  - greenwashing case
+  - greenwashing lawsuit
+  - greenwashing allegations
+  - fined for greenwashing
+  - accused of greenwashing
+  - sued for greenwashing
+  - greenwashing claims against
+cases:
+  sec_dws:
+    regulator_terms: [BaFin, prosecutor, prosecutors, raid, raided]
+    subject_terms: [Fixler, whistleblower, whistle-blower, "ESG claims probe", "overstated ESG", "misled investors"]
+  sec_gsam:
+    subject_terms: ["ESG funds probe", "ESG mutual funds", "ESG investigation"]
+  sec_bny_mellon:
+    subject_terms: ["ESG quality review"]
+  sec_wisdomtree:
+    subject_terms: ["ESG-marketed funds", "screen out fossil"]
+  sec_invesco:
+    subject_terms: ["ESG integrated", "ESG integration claims"]
+  asa_hsbc:
+    subject_terms: ["Adfree Cities", "banned ad", "ads banned", "ad banned", "misleading ads", "bus stop"]
+  rcc_ing:
+    subject_terms: [Fossielvrij, "Reclame Code", "misleading climate ad", "climate commercial"]
+  asic_mercer:
+    subject_terms: ["Sustainable Plus"]
+  asic_vanguard:
+    subject_terms: ["Ethically Conscious", "Select Exclusions", "infringement notice"]
+  asic_active_super:
+    subject_terms: [LGSS, "ethical and responsible"]
+  asic_future_super:
+    subject_terms: ["infringement notice", "Facebook post"]
+  asic_diversa:
+    subject_terms: ["infringement notice", "Cruelty Free Super"]
+  asic_morningstar:
+    subject_terms: ["infringement notice", "controversial weapons"]
+  asic_northern_trust:
+    subject_terms: ["infringement notice", "carbon intensity screen"]
+  asic_melbourne_securities:
+    subject_terms: ["infringement notice", "Bloom Climate Impact"]
+  asic_hesta:
+    subject_terms: ["infringement notice", "carbon emissions investment"]
+  asic_prime_super:
+    subject_terms: ["infringement notice", "tobacco manufacturers"]
+  asic_fiducian:
+    subject_terms: ["civil penalty", "Social Aspirations"]

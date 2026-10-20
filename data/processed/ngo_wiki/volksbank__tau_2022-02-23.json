@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "De_Volksbank",
+  "capture": "20220210080800",
+  "revision_id": 1068712377,
+  "revision_timestamp": "2022-01-29T23:18:44Z",
+  "n": 21,
+  "chars": 2557,
+  "words": 422
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "banktrack": {
+    "pages": 2,
+    "items": 17
+   },
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

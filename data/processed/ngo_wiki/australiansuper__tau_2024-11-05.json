@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "AustralianSuper",
+  "capture": "20241104090332",
+  "revision_id": 1253353910,
+  "revision_timestamp": "2024-10-25T14:56:37Z",
+  "n": 22,
+  "chars": 2937,
+  "words": 442
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

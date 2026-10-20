@@ -1,0 +1,33 @@
+provider,query,start,end,status,n_items,from_cache,purpose,error,logged_at
+gdelt_doc2,"""BNY Mellon"" (greenwashing OR greenwash)",2018-05-24,2022-05-24,200,7.0,False,event_date:sec_bny_mellon,,2026-10-19T01:09:40+00:00
+gdelt_doc2,"""BNY Mellon"" (greenwashing OR greenwash)",2018-05-24,2022-05-24,200,7.0,True,event_date:sec_bny_mellon,,2026-10-19T01:12:00+00:00
+gdelt_doc2,"""BNY Mellon"" (ESG OR sustainable OR ethical) (investigation OR probe OR regulator OR whistleblower)",2018-05-24,2022-05-24,200,15.0,False,event_date:sec_bny_mellon,,2026-10-19T01:12:21+00:00
+gdelt_doc2,"""BNY Mellon"" (misleading OR mislead) (climate OR ESG OR sustainable OR green)",2018-05-24,2022-05-24,200,8.0,False,event_date:sec_bny_mellon,,2026-10-19T01:14:25+00:00
+gdelt_doc2,"""Goldman Sachs Asset Management"" (greenwashing OR greenwash)",2018-11-23,2022-11-23,200,1.0,False,event_date:sec_gsam,,2026-10-19T01:15:26+00:00
+gdelt_doc2,"""Goldman Sachs Asset Management"" (ESG OR sustainable OR ethical) (investigation OR probe OR regulator OR whistleblower)",2018-11-23,2022-11-23,200,15.0,False,event_date:sec_gsam,,2026-10-19T01:16:34+00:00
+gdelt_doc2,"""Goldman Sachs Asset Management"" (misleading OR mislead) (climate OR ESG OR sustainable OR green)",2018-11-23,2022-11-23,200,9.0,False,event_date:sec_gsam,,2026-10-19T01:18:44+00:00
+gdelt_doc2,"""BNY Mellon"" (greenwashing OR greenwash)",2018-05-24,2022-05-24,200,7.0,True,event_date:sec_bny_mellon,,2026-10-19T01:19:49+00:00
+gdelt_doc2,"""BNY Mellon"" (ESG OR sustainable OR ethical) (investigation OR probe OR regulator OR whistleblower)",2018-05-24,2022-05-24,200,15.0,True,event_date:sec_bny_mellon,,2026-10-19T01:19:49+00:00
+gdelt_doc2,"""BNY Mellon"" (misleading OR mislead) (climate OR ESG OR sustainable OR green)",2018-05-24,2022-05-24,200,8.0,True,event_date:sec_bny_mellon,,2026-10-19T01:19:49+00:00
+gdelt_doc2,"""Goldman Sachs Asset Management"" (greenwashing OR greenwash)",2018-11-23,2022-11-23,200,1.0,True,event_date:sec_gsam,,2026-10-19T01:19:49+00:00
+gdelt_doc2,"""Goldman Sachs Asset Management"" (ESG OR sustainable OR ethical) (investigation OR probe OR regulator OR whistleblower)",2018-11-23,2022-11-23,200,15.0,True,event_date:sec_gsam,,2026-10-19T01:19:49+00:00
+gdelt_doc2,"""Goldman Sachs Asset Management"" (misleading OR mislead) (climate OR ESG OR sustainable OR green)",2018-11-23,2022-11-23,200,9.0,True,event_date:sec_gsam,,2026-10-19T01:19:49+00:00
+gdelt_doc2,"""BNY Mellon"" (greenwashing OR greenwash)",2018-05-24,2022-05-24,200,7.0,True,event_date:sec_bny_mellon,,2026-10-19T01:51:45+00:00
+gdelt_doc2,"""BNY Mellon"" (ESG OR sustainable OR ethical) (investigation OR probe OR regulator OR whistleblower)",2018-05-24,2022-05-24,200,15.0,True,event_date:sec_bny_mellon,,2026-10-19T01:51:45+00:00
+gdelt_doc2,"""BNY Mellon"" (misleading OR mislead) (climate OR ESG OR sustainable OR green)",2018-05-24,2022-05-24,200,8.0,True,event_date:sec_bny_mellon,,2026-10-19T01:51:45+00:00
+gdelt_doc2,"""Goldman Sachs Asset Management"" (greenwashing OR greenwash)",2018-11-23,2022-11-23,200,1.0,True,event_date:sec_gsam,,2026-10-19T01:51:45+00:00
+gdelt_doc2,"""Goldman Sachs Asset Management"" (ESG OR sustainable OR ethical) (investigation OR probe OR regulator OR whistleblower)",2018-11-23,2022-11-23,200,15.0,True,event_date:sec_gsam,,2026-10-19T01:51:45+00:00
+gdelt_doc2,"""Goldman Sachs Asset Management"" (misleading OR mislead) (climate OR ESG OR sustainable OR green)",2018-11-23,2022-11-23,200,9.0,True,event_date:sec_gsam,,2026-10-19T01:51:45+00:00
+gdelt_doc2,"""HSBC""",2019-10-19,2021-10-19,200,0.0,False,evidence_main:hsbc_uk:tau,,2026-10-19T02:31:21+00:00
+gdelt_doc2,HSBC,2019-10-19,2021-10-19,200,250.0,False,evidence_main:hsbc_uk:tau,,2026-10-19T02:57:37+00:00
+gdelt_doc2,DWS (Deutsche OR fund OR asset OR investment) (sustainability OR sustainable OR climate OR ESG),2024-10-01,2026-10-01,-2,,,evidence:dws:now,HTTP 429,2026-10-19T05:16:00+00:00
+gdelt_doc2,DWS (Deutsche OR fund OR asset OR investment) (sustainability OR sustainable OR climate OR ESG),2024-10-01,2026-10-01,200,17.0,False,evidence:dws:now,,2026-10-19T05:36:27+00:00
+gdelt_doc2,"DWS (Deutsche OR fund OR asset OR investment) (greenwashing OR greenwash OR ""fossil fuel"" OR coal OR controversy OR scandal OR criticism)",2024-10-01,2026-10-01,200,4.0,False,evidence:dws:now,,2026-10-19T06:28:07+00:00
+gdelt_doc2,"DWS (Deutsche OR fund OR asset OR investment) (app OR ""interest rates"" OR results OR earnings)",2024-10-01,2026-10-01,200,28.0,False,evidence:dws:now,,2026-10-19T06:28:51+00:00
+gdelt_doc2,"""Deutsche Bank"" (sustainability OR sustainable OR climate OR ESG)",2024-10-01,2026-10-01,200,250.0,False,evidence:deutsche_bank:now,,2026-10-19T06:39:55+00:00
+gdelt_doc2,"""Deutsche Bank"" (greenwashing OR greenwash OR ""fossil fuel"" OR coal OR controversy OR scandal OR criticism)",2024-10-01,2026-10-01,200,68.0,False,evidence:deutsche_bank:now,,2026-10-19T06:40:35+00:00
+gdelt_doc2,"""Deutsche Bank"" (app OR ""interest rates"" OR results OR earnings)",2024-10-01,2026-10-01,-2,,,evidence:deutsche_bank:now,HTTP 429,2026-10-19T07:42:18+00:00
+gdelt_doc2,"""Deutsche Bank"" (sustainability OR sustainable OR climate OR ESG)",2024-10-01,2026-10-01,200,250.0,True,evidence:deutsche_bank:now,,2026-10-19T07:52:18+00:00
+gdelt_doc2,"""Deutsche Bank"" (greenwashing OR greenwash OR ""fossil fuel"" OR coal OR controversy OR scandal OR criticism)",2024-10-01,2026-10-01,200,68.0,True,evidence:deutsche_bank:now,,2026-10-19T07:52:18+00:00
+gdelt_doc2,"""Deutsche Bank"" (app OR ""interest rates"" OR results OR earnings)",2024-10-01,2026-10-01,200,250.0,False,evidence:deutsche_bank:now,,2026-10-19T08:13:41+00:00
+gdelt_doc2,JPMorgan (sustainability OR sustainable OR climate OR ESG),2024-10-01,2026-10-01,-2,,,evidence:jpmorgan:now,HTTP 429,2026-10-19T09:14:48+00:00

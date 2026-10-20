@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "T._Rowe_Price",
+  "capture": "20230913183858",
+  "revision_id": 1171896455,
+  "revision_timestamp": "2023-08-23T20:03:09Z",
+  "n": 68,
+  "chars": 7893,
+  "words": 1259
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

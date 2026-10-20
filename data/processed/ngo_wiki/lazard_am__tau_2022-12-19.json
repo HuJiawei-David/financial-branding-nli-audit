@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "Lazard",
+  "capture": "20221208193445",
+  "revision_id": 1125282766,
+  "revision_timestamp": "2022-12-03T05:42:47Z",
+  "n": 106,
+  "chars": 11654,
+  "words": 1797
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}

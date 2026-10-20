@@ -1,0 +1,25 @@
+{
+ "wikipedia": {
+  "source": "wikipedia",
+  "article": "BNY_Mellon",
+  "capture": "20210211235745",
+  "revision_id": 1004306470,
+  "revision_timestamp": "2021-02-02T00:02:22Z",
+  "n": 201,
+  "chars": 26632,
+  "words": 4260
+ },
+ "ngo": {
+  "source": "ngo",
+  "ngos": {
+   "influencemap": {
+    "pages": 0,
+    "items": 0
+   },
+   "financemap": {
+    "pages": 0,
+    "items": 0
+   }
+  }
+ }
+}
