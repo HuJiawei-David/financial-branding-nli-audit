@@ -1,6 +1,6 @@
 """Build paper/title_page.docx from inputs/Title Page.docx, keeping everything unchanged except:
-(1) the title as required by the supervisor (the original title, with standardised capitalisation); (2) the data-and-code availability statement (with the flagged [REPO_URL] placeholder and
-licences); and adding (3) CRediT contribution placeholders flagged for the authors and (4) a copy of the
+(1) the title as required by the supervisor (the original title, with standardised capitalisation); (2) the data-and-code availability statement (repository URL and
+licences; the old Kaggle link is removed); and adding (3) CRediT contribution placeholders flagged for the authors and (4) a copy of the
 generative-AI declaration. The original paragraphs (authors, affiliations, other statements) are not edited."""
 from __future__ import annotations
 
@@ -13,6 +13,7 @@ from docx.enum.text import WD_COLOR_INDEX
 from src.utils import ROOT
 
 PAPER = ROOT / "paper"
+REPO_URL = "https://github.com/HuJiawei-David/financial-branding-nli-audit"
 
 
 def set_text_keep_first_run(p, text):
@@ -54,17 +55,16 @@ def main():
     d = Document(ROOT / "inputs" / "Title Page.docx")
     set_text_keep_first_run(d.paragraphs[0], title)
     avail = [p for p in d.paragraphs if p.text.startswith("Availability of data and code")][0]
-    set_text_keep_first_run(avail, "")
+    for el in list(avail._p):  # clear runs AND hyperlinks (the old Kaggle link is a hyperlink element)
+        if not el.tag.endswith("}pPr"):
+            avail._p.remove(el)
     b = avail.add_run("Availability of data and code: ")
     b.bold = True
     avail.add_run(
-        "All code, configuration files, collection logs, derived data (claim sentences, evidence excerpts of at most "
-        "300 characters, regulator-case records) and the scripts that generate every number, table and figure of the "
-        "article will be made available at ")
-    r = avail.add_run("[REPO_URL — to be inserted by the authors before submission]")
-    r.font.highlight_color = WD_COLOR_INDEX.YELLOW
-    avail.add_run(
-        ". Public datasets are used under their licences (environmental claims: CC BY-NC-SA 4.0; Climate-FEVER: research "
+        "All code, configuration files, collection logs, derived data (claim and evidence excerpts of at most 300 "
+        "characters with source links and dates, regulator-case records, claim- and institution-level scores) and the "
+        "scripts that generate every number, table and figure of the article are available at "
+        f"{REPO_URL} (private during review; to be made public upon acceptance). Public datasets are used under their licences (environmental claims: CC BY-NC-SA 4.0; Climate-FEVER: research "
         "use; Loughran–McDonald dictionary: academic use); third-party news text, Wikipedia text (CC BY-SA 4.0) and NGO "
         "pages are not redistributed beyond short excerpts with links. Models are open checkpoints (MIT, Apache-2.0 or "
         "CC BY-NC-SA 4.0 licences, listed in the repository).")
@@ -79,6 +79,11 @@ def main():
     p2.add_run(ai_decl)
     r = p2.add_run(" [AUTHORS: review and confirm this statement and the extent of human oversight before submission.]")
     r.font.highlight_color = WD_COLOR_INDEX.YELLOW
+    # drop hyperlink relationships no longer referenced by the text (e.g. the removed Kaggle link)
+    used = set(re.findall(r'r:id="(rId\d+)"', d.part._element.xml))
+    for rid, rel in list(d.part.rels.items()):
+        if rel.reltype.endswith("/hyperlink") and rid not in used:
+            del d.part.rels[rid]
     d.save(PAPER / "title_page.docx")
 
 
